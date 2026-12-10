@@ -3,17 +3,9 @@ const EMITEN_DATA = [
   {
     "ticker": "BBCA",
     "category": "Bluechip",
-    "price": 6050.0,
-    "change": 0.0,
+    "price": 5875.0,
+    "change": -2.89,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 6312.96,
-        "high": 6387.52,
-        "low": 6288.1,
-        "close": 6288.1,
-        "volume": 72157400
-      },
       {
         "date": "2026-09-17",
         "open": 6362.67,
@@ -485,23 +477,23 @@ const EMITEN_DATA = [
         "low": 6000.0,
         "close": 6050.0,
         "volume": 75718900
+      },
+      {
+        "date": "2026-12-09",
+        "open": 5975.0,
+        "high": 6000.0,
+        "low": 5875.0,
+        "close": 5875.0,
+        "volume": 100114000
       }
     ]
   },
   {
     "ticker": "BBRI",
     "category": "Bluechip",
-    "price": 3020.0,
-    "change": -1.95,
+    "price": 3000.0,
+    "change": -0.66,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 3310.0,
-        "high": 3360.0,
-        "low": 3310.0,
-        "close": 3330.0,
-        "volume": 118364900
-      },
       {
         "date": "2026-09-17",
         "open": 3350.0,
@@ -973,23 +965,23 @@ const EMITEN_DATA = [
         "low": 3010.0,
         "close": 3020.0,
         "volume": 142294200
+      },
+      {
+        "date": "2026-12-09",
+        "open": 3020.0,
+        "high": 3050.0,
+        "low": 2990.0,
+        "close": 3000.0,
+        "volume": 126066700
       }
     ]
   },
   {
     "ticker": "BMRI",
     "category": "Bluechip",
-    "price": 3960.0,
-    "change": 0.0,
+    "price": 3930.0,
+    "change": -0.76,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 4300.0,
-        "high": 4320.0,
-        "low": 4260.0,
-        "close": 4260.0,
-        "volume": 140870900
-      },
       {
         "date": "2026-09-17",
         "open": 4340.0,
@@ -1461,23 +1453,23 @@ const EMITEN_DATA = [
         "low": 3920.0,
         "close": 3960.0,
         "volume": 88013500
+      },
+      {
+        "date": "2026-12-09",
+        "open": 3930.0,
+        "high": 3960.0,
+        "low": 3910.0,
+        "close": 3930.0,
+        "volume": 80807600
       }
     ]
   },
   {
     "ticker": "BBNI",
     "category": "Bluechip",
-    "price": 3580.0,
-    "change": -0.56,
+    "price": 3550.0,
+    "change": -0.84,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 3750.0,
-        "high": 3780.0,
-        "low": 3730.0,
-        "close": 3730.0,
-        "volume": 20577300
-      },
       {
         "date": "2026-09-17",
         "open": 3740.0,
@@ -1949,23 +1941,23 @@ const EMITEN_DATA = [
         "low": 3550.0,
         "close": 3580.0,
         "volume": 16686100
+      },
+      {
+        "date": "2026-12-09",
+        "open": 3570.0,
+        "high": 3580.0,
+        "low": 3510.0,
+        "close": 3550.0,
+        "volume": 23141500
       }
     ]
   },
   {
     "ticker": "TLKM",
     "category": "Bluechip",
-    "price": 2110.0,
-    "change": 1.44,
+    "price": 2090.0,
+    "change": -0.95,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 2700.0,
-        "high": 2710.0,
-        "low": 2650.0,
-        "close": 2660.0,
-        "volume": 72687900
-      },
       {
         "date": "2026-09-17",
         "open": 2630.0,
@@ -2437,23 +2429,23 @@ const EMITEN_DATA = [
         "low": 2070.0,
         "close": 2110.0,
         "volume": 103377800
+      },
+      {
+        "date": "2026-12-09",
+        "open": 2110.0,
+        "high": 2140.0,
+        "low": 2070.0,
+        "close": 2090.0,
+        "volume": 108891300
       }
     ]
   },
   {
     "ticker": "ASII",
     "category": "Bluechip",
-    "price": 5675.0,
-    "change": 0.44,
+    "price": 5575.0,
+    "change": -1.76,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 4809.96,
-        "high": 4809.96,
-        "low": 4731.59,
-        "close": 4751.19,
-        "volume": 35084600
-      },
       {
         "date": "2026-09-17",
         "open": 4770.78,
@@ -2925,23 +2917,23 @@ const EMITEN_DATA = [
         "low": 5600.0,
         "close": 5675.0,
         "volume": 14280900
+      },
+      {
+        "date": "2026-12-09",
+        "open": 5675.0,
+        "high": 5700.0,
+        "low": 5525.0,
+        "close": 5575.0,
+        "volume": 29851700
       }
     ]
   },
   {
     "ticker": "UNVR",
     "category": "Bluechip",
-    "price": 1610.0,
-    "change": -1.83,
+    "price": 1580.0,
+    "change": -1.86,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1630.0,
-        "high": 1630.0,
-        "low": 1615.0,
-        "close": 1620.0,
-        "volume": 26907500
-      },
       {
         "date": "2026-09-17",
         "open": 1620.0,
@@ -3413,23 +3405,23 @@ const EMITEN_DATA = [
         "low": 1605.0,
         "close": 1610.0,
         "volume": 9423000
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1620.0,
+        "high": 1630.0,
+        "low": 1575.0,
+        "close": 1580.0,
+        "volume": 15671400
       }
     ]
   },
   {
     "ticker": "ICBP",
     "category": "Bluechip",
-    "price": 7275.0,
-    "change": 0.69,
+    "price": 7200.0,
+    "change": -1.03,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 6900.0,
-        "high": 7025.0,
-        "low": 6800.0,
-        "close": 7025.0,
-        "volume": 3961900
-      },
       {
         "date": "2026-09-17",
         "open": 7000.0,
@@ -3901,6 +3893,14 @@ const EMITEN_DATA = [
         "low": 7175.0,
         "close": 7275.0,
         "volume": 3627200
+      },
+      {
+        "date": "2026-12-09",
+        "open": 7250.0,
+        "high": 7250.0,
+        "low": 7150.0,
+        "close": 7200.0,
+        "volume": 1120300
       }
     ]
   },
@@ -3908,16 +3908,8 @@ const EMITEN_DATA = [
     "ticker": "INDF",
     "category": "Bluechip",
     "price": 7450.0,
-    "change": 2.05,
+    "change": 0.0,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 7250.0,
-        "high": 7300.0,
-        "low": 7150.0,
-        "close": 7225.0,
-        "volume": 5718000
-      },
       {
         "date": "2026-09-17",
         "open": 7225.0,
@@ -4389,23 +4381,23 @@ const EMITEN_DATA = [
         "low": 7275.0,
         "close": 7450.0,
         "volume": 4942800
+      },
+      {
+        "date": "2026-12-09",
+        "open": 7425.0,
+        "high": 7475.0,
+        "low": 7350.0,
+        "close": 7450.0,
+        "volume": 3020400
       }
     ]
   },
   {
     "ticker": "AMRT",
     "category": "Bluechip",
-    "price": 1040.0,
-    "change": 2.46,
+    "price": 1015.0,
+    "change": -2.4,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1284.92,
-        "high": 1299.75,
-        "low": 1279.98,
-        "close": 1284.92,
-        "volume": 22212300
-      },
       {
         "date": "2026-09-17",
         "open": 1284.92,
@@ -4877,23 +4869,23 @@ const EMITEN_DATA = [
         "low": 1020.0,
         "close": 1040.0,
         "volume": 36406500
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1035.0,
+        "high": 1040.0,
+        "low": 1015.0,
+        "close": 1015.0,
+        "volume": 11672300
       }
     ]
   },
   {
     "ticker": "TPIA",
     "category": "Bluechip",
-    "price": 1305.0,
-    "change": -1.14,
+    "price": 1215.0,
+    "change": -6.9,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1835.0,
-        "high": 1870.0,
-        "low": 1825.0,
-        "close": 1825.0,
-        "volume": 66688400
-      },
       {
         "date": "2026-09-17",
         "open": 1830.0,
@@ -5365,23 +5357,23 @@ const EMITEN_DATA = [
         "low": 1295.0,
         "close": 1305.0,
         "volume": 37430000
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1310.0,
+        "high": 1315.0,
+        "low": 1215.0,
+        "close": 1215.0,
+        "volume": 67393700
       }
     ]
   },
   {
     "ticker": "BREN",
     "category": "Bluechip",
-    "price": 2740.0,
-    "change": -4.53,
+    "price": 2690.0,
+    "change": -1.82,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 3100.0,
-        "high": 3160.0,
-        "low": 3090.0,
-        "close": 3090.0,
-        "volume": 7016300
-      },
       {
         "date": "2026-09-17",
         "open": 3090.0,
@@ -5853,23 +5845,23 @@ const EMITEN_DATA = [
         "low": 2720.0,
         "close": 2740.0,
         "volume": 29552300
+      },
+      {
+        "date": "2026-12-09",
+        "open": 2710.0,
+        "high": 2800.0,
+        "low": 2640.0,
+        "close": 2690.0,
+        "volume": 39009200
       }
     ]
   },
   {
     "ticker": "BYAN",
     "category": "Bluechip",
-    "price": 9200.0,
-    "change": 0.27,
+    "price": 9000.0,
+    "change": -2.17,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 10200.0,
-        "high": 12225.0,
-        "low": 10175.0,
-        "close": 11350.0,
-        "volume": 9855500
-      },
       {
         "date": "2026-09-17",
         "open": 11350.0,
@@ -6341,23 +6333,23 @@ const EMITEN_DATA = [
         "low": 9125.0,
         "close": 9200.0,
         "volume": 337000
+      },
+      {
+        "date": "2026-12-09",
+        "open": 9200.0,
+        "high": 9250.0,
+        "low": 8800.0,
+        "close": 9000.0,
+        "volume": 333700
       }
     ]
   },
   {
     "ticker": "CPIN",
     "category": "Bluechip",
-    "price": 2290.0,
-    "change": -0.43,
+    "price": 2280.0,
+    "change": -0.44,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 3080.0,
-        "high": 3180.0,
-        "low": 3080.0,
-        "close": 3120.0,
-        "volume": 18585500
-      },
       {
         "date": "2026-09-17",
         "open": 3120.0,
@@ -6829,6 +6821,14 @@ const EMITEN_DATA = [
         "low": 2280.0,
         "close": 2290.0,
         "volume": 9323300
+      },
+      {
+        "date": "2026-12-09",
+        "open": 2290.0,
+        "high": 2300.0,
+        "low": 2250.0,
+        "close": 2280.0,
+        "volume": 13542500
       }
     ]
   },
@@ -6836,16 +6836,8 @@ const EMITEN_DATA = [
     "ticker": "GOTO",
     "category": "Bluechip",
     "price": 26.0,
-    "change": -3.7,
+    "change": 0.0,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 50.0,
-        "high": 50.0,
-        "low": 50.0,
-        "close": 50.0,
-        "volume": 5406900
-      },
       {
         "date": "2026-09-17",
         "open": 50.0,
@@ -7317,23 +7309,23 @@ const EMITEN_DATA = [
         "low": 26.0,
         "close": 26.0,
         "volume": 1368378600
+      },
+      {
+        "date": "2026-12-09",
+        "open": 26.0,
+        "high": 27.0,
+        "low": 25.0,
+        "close": 26.0,
+        "volume": 4206260000
       }
     ]
   },
   {
     "ticker": "KLBF",
     "category": "Bluechip",
-    "price": 785.0,
-    "change": 1.29,
+    "price": 780.0,
+    "change": -0.64,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 765.0,
-        "high": 775.0,
-        "low": 755.0,
-        "close": 760.0,
-        "volume": 67032400
-      },
       {
         "date": "2026-09-17",
         "open": 760.0,
@@ -7805,23 +7797,23 @@ const EMITEN_DATA = [
         "low": 770.0,
         "close": 785.0,
         "volume": 12616500
+      },
+      {
+        "date": "2026-12-09",
+        "open": 785.0,
+        "high": 790.0,
+        "low": 770.0,
+        "close": 780.0,
+        "volume": 10055100
       }
     ]
   },
   {
     "ticker": "ADRO",
     "category": "Energy/Mining",
-    "price": 2590.0,
-    "change": 0.78,
+    "price": 2410.0,
+    "change": -6.95,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 2590.0,
-        "high": 2680.0,
-        "low": 2580.0,
-        "close": 2600.0,
-        "volume": 53235800
-      },
       {
         "date": "2026-09-17",
         "open": 2600.0,
@@ -8293,23 +8285,23 @@ const EMITEN_DATA = [
         "low": 2550.0,
         "close": 2590.0,
         "volume": 69543500
+      },
+      {
+        "date": "2026-12-09",
+        "open": 2410.0,
+        "high": 2410.0,
+        "low": 2410.0,
+        "close": 2410.0,
+        "volume": 12967200
       }
     ]
   },
   {
     "ticker": "PTBA",
     "category": "Energy/Mining",
-    "price": 3100.0,
-    "change": 0.0,
+    "price": 3040.0,
+    "change": -1.94,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 3020.0,
-        "high": 3070.0,
-        "low": 2980.0,
-        "close": 3000.0,
-        "volume": 25481200
-      },
       {
         "date": "2026-09-17",
         "open": 3010.0,
@@ -8781,23 +8773,23 @@ const EMITEN_DATA = [
         "low": 3060.0,
         "close": 3100.0,
         "volume": 9437000
+      },
+      {
+        "date": "2026-12-09",
+        "open": 3100.0,
+        "high": 3120.0,
+        "low": 3020.0,
+        "close": 3040.0,
+        "volume": 7459200
       }
     ]
   },
   {
     "ticker": "ITMG",
     "category": "Energy/Mining",
-    "price": 24850.0,
-    "change": 0.2,
+    "price": 24800.0,
+    "change": -0.2,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 26175.0,
-        "high": 26525.0,
-        "low": 25800.0,
-        "close": 26225.0,
-        "volume": 1982500
-      },
       {
         "date": "2026-09-17",
         "open": 26225.0,
@@ -9269,23 +9261,23 @@ const EMITEN_DATA = [
         "low": 24800.0,
         "close": 24850.0,
         "volume": 499000
+      },
+      {
+        "date": "2026-12-09",
+        "open": 24850.0,
+        "high": 25000.0,
+        "low": 24800.0,
+        "close": 24800.0,
+        "volume": 452200
       }
     ]
   },
   {
     "ticker": "MEDC",
     "category": "Energy/Mining",
-    "price": 1260.0,
-    "change": 0.4,
+    "price": 1230.0,
+    "change": -2.38,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1575.0,
-        "high": 1615.0,
-        "low": 1555.0,
-        "close": 1565.0,
-        "volume": 49941700
-      },
       {
         "date": "2026-09-17",
         "open": 1565.0,
@@ -9757,6 +9749,14 @@ const EMITEN_DATA = [
         "low": 1245.0,
         "close": 1260.0,
         "volume": 45447000
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1265.0,
+        "high": 1265.0,
+        "low": 1220.0,
+        "close": 1230.0,
+        "volume": 31853400
       }
     ]
   },
@@ -9764,16 +9764,8 @@ const EMITEN_DATA = [
     "ticker": "ANTM",
     "category": "Energy/Mining",
     "price": 2760.0,
-    "change": -1.43,
+    "change": 0.0,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 3260.0,
-        "high": 3340.0,
-        "low": 3200.0,
-        "close": 3220.0,
-        "volume": 142697700
-      },
       {
         "date": "2026-09-17",
         "open": 3250.0,
@@ -10245,23 +10237,23 @@ const EMITEN_DATA = [
         "low": 2740.0,
         "close": 2760.0,
         "volume": 34577700
+      },
+      {
+        "date": "2026-12-09",
+        "open": 2760.0,
+        "high": 2780.0,
+        "low": 2730.0,
+        "close": 2760.0,
+        "volume": 31105400
       }
     ]
   },
   {
     "ticker": "INCO",
     "category": "Energy/Mining",
-    "price": 3570.0,
-    "change": -1.11,
+    "price": 3520.0,
+    "change": -1.4,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 4640.0,
-        "high": 4880.0,
-        "low": 4600.0,
-        "close": 4830.0,
-        "volume": 33992100
-      },
       {
         "date": "2026-09-17",
         "open": 4850.0,
@@ -10733,23 +10725,23 @@ const EMITEN_DATA = [
         "low": 3540.0,
         "close": 3570.0,
         "volume": 7262000
+      },
+      {
+        "date": "2026-12-09",
+        "open": 3570.0,
+        "high": 3590.0,
+        "low": 3500.0,
+        "close": 3520.0,
+        "volume": 5013700
       }
     ]
   },
   {
     "ticker": "PGAS",
     "category": "Energy/Mining",
-    "price": 1625.0,
-    "change": 2.52,
+    "price": 1620.0,
+    "change": -0.31,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1530.0,
-        "high": 1550.0,
-        "low": 1520.0,
-        "close": 1520.0,
-        "volume": 46415400
-      },
       {
         "date": "2026-09-17",
         "open": 1520.0,
@@ -11221,23 +11213,23 @@ const EMITEN_DATA = [
         "low": 1585.0,
         "close": 1625.0,
         "volume": 50500500
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1625.0,
+        "high": 1630.0,
+        "low": 1600.0,
+        "close": 1620.0,
+        "volume": 25954900
       }
     ]
   },
   {
     "ticker": "AKRA",
     "category": "Energy/Mining",
-    "price": 1245.0,
-    "change": 0.4,
+    "price": 1240.0,
+    "change": -0.4,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1515.0,
-        "high": 1515.0,
-        "low": 1475.0,
-        "close": 1475.0,
-        "volume": 6541100
-      },
       {
         "date": "2026-09-17",
         "open": 1475.0,
@@ -11709,23 +11701,23 @@ const EMITEN_DATA = [
         "low": 1220.0,
         "close": 1245.0,
         "volume": 21450900
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1250.0,
+        "high": 1250.0,
+        "low": 1210.0,
+        "close": 1240.0,
+        "volume": 12328900
       }
     ]
   },
   {
     "ticker": "HRUM",
     "category": "Energy/Mining",
-    "price": 670.0,
-    "change": 0.75,
+    "price": 660.0,
+    "change": -1.49,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 900.0,
-        "high": 915.0,
-        "low": 885.0,
-        "close": 885.0,
-        "volume": 11565300
-      },
       {
         "date": "2026-09-17",
         "open": 885.0,
@@ -12197,23 +12189,23 @@ const EMITEN_DATA = [
         "low": 660.0,
         "close": 670.0,
         "volume": 3924700
+      },
+      {
+        "date": "2026-12-09",
+        "open": 670.0,
+        "high": 675.0,
+        "low": 655.0,
+        "close": 660.0,
+        "volume": 3968600
       }
     ]
   },
   {
     "ticker": "MBMA",
     "category": "Energy/Mining",
-    "price": 396.0,
-    "change": -1.98,
+    "price": 386.0,
+    "change": -2.53,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 496.0,
-        "high": 515.0,
-        "low": 492.0,
-        "close": 500.0,
-        "volume": 108854900
-      },
       {
         "date": "2026-09-17",
         "open": 515.0,
@@ -12685,23 +12677,23 @@ const EMITEN_DATA = [
         "low": 392.0,
         "close": 396.0,
         "volume": 142504300
+      },
+      {
+        "date": "2026-12-09",
+        "open": 396.0,
+        "high": 398.0,
+        "low": 376.0,
+        "close": 386.0,
+        "volume": 144518800
       }
     ]
   },
   {
     "ticker": "NCKL",
     "category": "Energy/Mining",
-    "price": 700.0,
-    "change": -0.71,
+    "price": 690.0,
+    "change": -1.43,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 915.0,
-        "high": 940.0,
-        "low": 905.0,
-        "close": 920.0,
-        "volume": 43162500
-      },
       {
         "date": "2026-09-17",
         "open": 920.0,
@@ -13173,23 +13165,23 @@ const EMITEN_DATA = [
         "low": 690.0,
         "close": 700.0,
         "volume": 36382800
+      },
+      {
+        "date": "2026-12-09",
+        "open": 700.0,
+        "high": 700.0,
+        "low": 690.0,
+        "close": 690.0,
+        "volume": 19556700
       }
     ]
   },
   {
     "ticker": "AMMN",
     "category": "Energy/Mining",
-    "price": 3690.0,
-    "change": -1.34,
+    "price": 3710.0,
+    "change": 0.54,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 5075.0,
-        "high": 5275.0,
-        "low": 5050.0,
-        "close": 5150.0,
-        "volume": 101755700
-      },
       {
         "date": "2026-09-17",
         "open": 5125.0,
@@ -13661,23 +13653,23 @@ const EMITEN_DATA = [
         "low": 3680.0,
         "close": 3690.0,
         "volume": 22309500
+      },
+      {
+        "date": "2026-12-09",
+        "open": 3700.0,
+        "high": 3740.0,
+        "low": 3630.0,
+        "close": 3710.0,
+        "volume": 22528900
       }
     ]
   },
   {
     "ticker": "CUAN",
     "category": "Energy/Mining",
-    "price": 364.0,
-    "change": 0.55,
+    "price": 346.0,
+    "change": -4.95,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 920.0,
-        "high": 940.0,
-        "low": 900.0,
-        "close": 900.0,
-        "volume": 208893400
-      },
       {
         "date": "2026-09-17",
         "open": 905.0,
@@ -14149,23 +14141,23 @@ const EMITEN_DATA = [
         "low": 360.0,
         "close": 364.0,
         "volume": 96831900
+      },
+      {
+        "date": "2026-12-09",
+        "open": 364.0,
+        "high": 366.0,
+        "low": 342.0,
+        "close": 346.0,
+        "volume": 88311700
       }
     ]
   },
   {
     "ticker": "DOID",
     "category": "Energy/Mining",
-    "price": 184.0,
-    "change": 34.31,
+    "price": 172.0,
+    "change": -6.52,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 244.0,
-        "high": 244.0,
-        "low": 236.0,
-        "close": 240.0,
-        "volume": 2547000
-      },
       {
         "date": "2026-09-17",
         "open": 238.0,
@@ -14637,23 +14629,23 @@ const EMITEN_DATA = [
         "low": 132.0,
         "close": 184.0,
         "volume": 336634700
+      },
+      {
+        "date": "2026-12-09",
+        "open": 181.0,
+        "high": 192.0,
+        "low": 172.0,
+        "close": 172.0,
+        "volume": 146585100
       }
     ]
   },
   {
     "ticker": "INDY",
     "category": "Energy/Mining",
-    "price": 1625.0,
-    "change": -0.31,
+    "price": 1565.0,
+    "change": -3.69,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 2740.0,
-        "high": 2800.0,
-        "low": 2700.0,
-        "close": 2700.0,
-        "volume": 15195400
-      },
       {
         "date": "2026-09-17",
         "open": 2700.0,
@@ -15125,23 +15117,23 @@ const EMITEN_DATA = [
         "low": 1615.0,
         "close": 1625.0,
         "volume": 10045400
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1660.0,
+        "high": 1660.0,
+        "low": 1550.0,
+        "close": 1565.0,
+        "volume": 13829400
       }
     ]
   },
   {
     "ticker": "ELSA",
     "category": "Energy/Mining",
-    "price": 615.0,
-    "change": -0.81,
+    "price": 600.0,
+    "change": -2.44,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 720.0,
-        "high": 735.0,
-        "low": 700.0,
-        "close": 710.0,
-        "volume": 15384800
-      },
       {
         "date": "2026-09-17",
         "open": 710.0,
@@ -15613,23 +15605,23 @@ const EMITEN_DATA = [
         "low": 610.0,
         "close": 615.0,
         "volume": 10008600
+      },
+      {
+        "date": "2026-12-09",
+        "open": 615.0,
+        "high": 615.0,
+        "low": 595.0,
+        "close": 600.0,
+        "volume": 8590200
       }
     ]
   },
   {
     "ticker": "ENRG",
     "category": "Energy/Mining",
-    "price": 675.0,
-    "change": -0.74,
+    "price": 640.0,
+    "change": -5.19,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1440.0,
-        "high": 1455.0,
-        "low": 1365.0,
-        "close": 1365.0,
-        "volume": 55022100
-      },
       {
         "date": "2026-09-17",
         "open": 1350.0,
@@ -16101,23 +16093,23 @@ const EMITEN_DATA = [
         "low": 670.0,
         "close": 675.0,
         "volume": 63715700
+      },
+      {
+        "date": "2026-12-09",
+        "open": 680.0,
+        "high": 690.0,
+        "low": 630.0,
+        "close": 640.0,
+        "volume": 100159700
       }
     ]
   },
   {
     "ticker": "BUMI",
     "category": "Energy/Mining",
-    "price": 147.0,
-    "change": 2.8,
+    "price": 139.0,
+    "change": -5.44,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 208.0,
-        "high": 210.0,
-        "low": 200.0,
-        "close": 202.0,
-        "volume": 2455123200
-      },
       {
         "date": "2026-09-17",
         "open": 202.0,
@@ -16589,23 +16581,23 @@ const EMITEN_DATA = [
         "low": 144.0,
         "close": 147.0,
         "volume": 1375562300
+      },
+      {
+        "date": "2026-12-09",
+        "open": 148.0,
+        "high": 148.0,
+        "low": 139.0,
+        "close": 139.0,
+        "volume": 1782191500
       }
     ]
   },
   {
     "ticker": "DEWA",
     "category": "Energy/Mining",
-    "price": 284.0,
-    "change": 7.58,
+    "price": 266.0,
+    "change": -6.34,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 394.0,
-        "high": 400.0,
-        "low": 370.0,
-        "close": 370.0,
-        "volume": 935627600
-      },
       {
         "date": "2026-09-17",
         "open": 368.0,
@@ -17077,23 +17069,23 @@ const EMITEN_DATA = [
         "low": 266.0,
         "close": 284.0,
         "volume": 1328252900
+      },
+      {
+        "date": "2026-12-09",
+        "open": 284.0,
+        "high": 284.0,
+        "low": 266.0,
+        "close": 266.0,
+        "volume": 788059800
       }
     ]
   },
   {
     "ticker": "BRMS",
     "category": "Energy/Mining",
-    "price": 304.0,
-    "change": 2.01,
+    "price": 284.0,
+    "change": -6.58,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 735.0,
-        "high": 750.0,
-        "low": 725.0,
-        "close": 730.0,
-        "volume": 416318400
-      },
       {
         "date": "2026-09-17",
         "open": 730.0,
@@ -17565,23 +17557,23 @@ const EMITEN_DATA = [
         "low": 300.0,
         "close": 304.0,
         "volume": 570132100
+      },
+      {
+        "date": "2026-12-09",
+        "open": 306.0,
+        "high": 306.0,
+        "low": 284.0,
+        "close": 284.0,
+        "volume": 772175100
       }
     ]
   },
   {
     "ticker": "HUMI",
     "category": "Energy/Mining",
-    "price": 83.0,
-    "change": -2.35,
+    "price": 79.0,
+    "change": -4.82,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 134.0,
-        "high": 134.0,
-        "low": 130.0,
-        "close": 130.0,
-        "volume": 16133700
-      },
       {
         "date": "2026-09-17",
         "open": 130.0,
@@ -18053,23 +18045,23 @@ const EMITEN_DATA = [
         "low": 83.0,
         "close": 83.0,
         "volume": 12888700
+      },
+      {
+        "date": "2026-12-09",
+        "open": 83.0,
+        "high": 84.0,
+        "low": 79.0,
+        "close": 79.0,
+        "volume": 18697200
       }
     ]
   },
   {
     "ticker": "BNBR",
     "category": "Energy/Mining",
-    "price": 45.0,
-    "change": 2.27,
+    "price": 42.0,
+    "change": -6.67,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 92.0,
-        "high": 94.0,
-        "low": 90.0,
-        "close": 90.0,
-        "volume": 494346700
-      },
       {
         "date": "2026-09-17",
         "open": 89.0,
@@ -18541,23 +18533,23 @@ const EMITEN_DATA = [
         "low": 44.0,
         "close": 45.0,
         "volume": 178165900
+      },
+      {
+        "date": "2026-12-09",
+        "open": 45.0,
+        "high": 45.0,
+        "low": 42.0,
+        "close": 42.0,
+        "volume": 270446900
       }
     ]
   },
   {
     "ticker": "TINS",
     "category": "Energy/Mining",
-    "price": 3230.0,
-    "change": 0.0,
+    "price": 3160.0,
+    "change": -2.17,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 4740.0,
-        "high": 4880.0,
-        "low": 4660.0,
-        "close": 4680.0,
-        "volume": 37902900
-      },
       {
         "date": "2026-09-17",
         "open": 4690.0,
@@ -19029,23 +19021,23 @@ const EMITEN_DATA = [
         "low": 3200.0,
         "close": 3230.0,
         "volume": 14664400
+      },
+      {
+        "date": "2026-12-09",
+        "open": 3240.0,
+        "high": 3250.0,
+        "low": 3150.0,
+        "close": 3160.0,
+        "volume": 20145600
       }
     ]
   },
   {
     "ticker": "PSAB",
     "category": "Energy/Mining",
-    "price": 412.0,
-    "change": 0.98,
+    "price": 396.0,
+    "change": -3.88,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 550.0,
-        "high": 560.0,
-        "low": 545.0,
-        "close": 555.0,
-        "volume": 59338800
-      },
       {
         "date": "2026-09-17",
         "open": 555.0,
@@ -19517,23 +19509,23 @@ const EMITEN_DATA = [
         "low": 406.0,
         "close": 412.0,
         "volume": 55694700
+      },
+      {
+        "date": "2026-12-09",
+        "open": 414.0,
+        "high": 414.0,
+        "low": 392.0,
+        "close": 396.0,
+        "volume": 67523900
       }
     ]
   },
   {
     "ticker": "BRIS",
     "category": "Financials",
-    "price": 1125.0,
-    "change": 1.81,
+    "price": 1105.0,
+    "change": -1.78,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1700.0,
-        "high": 1705.0,
-        "low": 1660.0,
-        "close": 1665.0,
-        "volume": 28832500
-      },
       {
         "date": "2026-09-17",
         "open": 1660.0,
@@ -20005,23 +19997,23 @@ const EMITEN_DATA = [
         "low": 1105.0,
         "close": 1125.0,
         "volume": 15552300
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1125.0,
+        "high": 1130.0,
+        "low": 1100.0,
+        "close": 1105.0,
+        "volume": 31140900
       }
     ]
   },
   {
     "ticker": "BBTN",
     "category": "Financials",
-    "price": 985.0,
-    "change": 0.51,
+    "price": 950.0,
+    "change": -3.55,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1185.0,
-        "high": 1190.0,
-        "low": 1170.0,
-        "close": 1170.0,
-        "volume": 16622400
-      },
       {
         "date": "2026-09-17",
         "open": 1175.0,
@@ -20493,6 +20485,14 @@ const EMITEN_DATA = [
         "low": 975.0,
         "close": 985.0,
         "volume": 5575300
+      },
+      {
+        "date": "2026-12-09",
+        "open": 980.0,
+        "high": 985.0,
+        "low": 950.0,
+        "close": 950.0,
+        "volume": 9810600
       }
     ]
   },
@@ -20500,16 +20500,8 @@ const EMITEN_DATA = [
     "ticker": "BDMN",
     "category": "Financials",
     "price": 4800.0,
-    "change": -0.41,
+    "change": 0.0,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 4420.0,
-        "high": 4440.0,
-        "low": 4380.0,
-        "close": 4420.0,
-        "volume": 542400
-      },
       {
         "date": "2026-09-17",
         "open": 4420.0,
@@ -20981,511 +20973,511 @@ const EMITEN_DATA = [
         "low": 4770.0,
         "close": 4800.0,
         "volume": 462600
+      },
+      {
+        "date": "2026-12-09",
+        "open": 4790.0,
+        "high": 4850.0,
+        "low": 4740.0,
+        "close": 4800.0,
+        "volume": 666700
       }
     ]
   },
   {
     "ticker": "BNGA",
     "category": "Financials",
-    "price": 1655.0,
-    "change": 0.3,
+    "price": 1591.41,
+    "change": -0.6,
     "history": [
       {
-        "date": "2026-09-16",
-        "open": 1750.0,
-        "high": 1750.0,
-        "low": 1730.0,
-        "close": 1735.0,
-        "volume": 1827000
-      },
-      {
         "date": "2026-09-17",
-        "open": 1735.0,
-        "high": 1745.0,
-        "low": 1730.0,
-        "close": 1735.0,
+        "open": 1678.48,
+        "high": 1688.15,
+        "low": 1673.64,
+        "close": 1678.48,
         "volume": 3240300
       },
       {
         "date": "2026-09-18",
-        "open": 1735.0,
-        "high": 1765.0,
-        "low": 1720.0,
-        "close": 1765.0,
+        "open": 1678.48,
+        "high": 1707.5,
+        "low": 1663.97,
+        "close": 1707.5,
         "volume": 11331200
       },
       {
         "date": "2026-09-21",
-        "open": 1765.0,
-        "high": 1775.0,
-        "low": 1745.0,
-        "close": 1755.0,
+        "open": 1707.5,
+        "high": 1717.17,
+        "low": 1688.15,
+        "close": 1697.83,
         "volume": 3698600
       },
       {
         "date": "2026-09-22",
-        "open": 1755.0,
-        "high": 1760.0,
-        "low": 1725.0,
-        "close": 1735.0,
+        "open": 1697.83,
+        "high": 1702.66,
+        "low": 1668.8,
+        "close": 1678.48,
         "volume": 3858100
       },
       {
         "date": "2026-09-23",
-        "open": 1745.0,
-        "high": 1765.0,
-        "low": 1740.0,
-        "close": 1760.0,
+        "open": 1688.15,
+        "high": 1707.5,
+        "low": 1683.32,
+        "close": 1702.66,
         "volume": 3853300
       },
       {
         "date": "2026-09-24",
-        "open": 1765.0,
-        "high": 1775.0,
-        "low": 1730.0,
-        "close": 1730.0,
+        "open": 1707.5,
+        "high": 1717.17,
+        "low": 1673.64,
+        "close": 1673.64,
         "volume": 2378400
       },
       {
         "date": "2026-09-25",
-        "open": 1730.0,
-        "high": 1745.0,
-        "low": 1720.0,
-        "close": 1740.0,
+        "open": 1673.64,
+        "high": 1688.15,
+        "low": 1663.97,
+        "close": 1683.32,
         "volume": 1300300
       },
       {
         "date": "2026-09-28",
-        "open": 1740.0,
-        "high": 1745.0,
-        "low": 1720.0,
-        "close": 1730.0,
+        "open": 1683.32,
+        "high": 1688.15,
+        "low": 1663.97,
+        "close": 1673.64,
         "volume": 1739800
       },
       {
         "date": "2026-09-29",
-        "open": 1730.0,
-        "high": 1735.0,
-        "low": 1710.0,
-        "close": 1730.0,
+        "open": 1673.64,
+        "high": 1678.48,
+        "low": 1654.29,
+        "close": 1673.64,
         "volume": 2440000
       },
       {
         "date": "2026-09-30",
-        "open": 1725.0,
-        "high": 1735.0,
-        "low": 1720.0,
-        "close": 1720.0,
+        "open": 1668.8,
+        "high": 1678.48,
+        "low": 1663.97,
+        "close": 1663.97,
         "volume": 2592400
       },
       {
         "date": "2026-10-01",
-        "open": 1720.0,
-        "high": 1720.0,
-        "low": 1685.0,
-        "close": 1685.0,
+        "open": 1663.97,
+        "high": 1663.97,
+        "low": 1630.11,
+        "close": 1630.11,
         "volume": 3360800
       },
       {
         "date": "2026-10-02",
-        "open": 1685.0,
-        "high": 1710.0,
-        "low": 1680.0,
-        "close": 1695.0,
+        "open": 1630.11,
+        "high": 1654.29,
+        "low": 1625.27,
+        "close": 1639.78,
         "volume": 1467600
       },
       {
         "date": "2026-10-05",
-        "open": 1695.0,
-        "high": 1700.0,
-        "low": 1685.0,
-        "close": 1690.0,
+        "open": 1639.78,
+        "high": 1644.62,
+        "low": 1630.11,
+        "close": 1634.94,
         "volume": 2238500
       },
       {
         "date": "2026-10-06",
-        "open": 1695.0,
-        "high": 1710.0,
-        "low": 1690.0,
-        "close": 1700.0,
+        "open": 1639.78,
+        "high": 1654.29,
+        "low": 1634.94,
+        "close": 1644.62,
         "volume": 1502100
       },
       {
         "date": "2026-10-07",
-        "open": 1700.0,
-        "high": 1715.0,
-        "low": 1700.0,
-        "close": 1710.0,
+        "open": 1644.62,
+        "high": 1659.13,
+        "low": 1644.62,
+        "close": 1654.29,
         "volume": 1152700
       },
       {
         "date": "2026-10-08",
-        "open": 1710.0,
-        "high": 1715.0,
-        "low": 1685.0,
-        "close": 1685.0,
+        "open": 1654.29,
+        "high": 1659.13,
+        "low": 1630.11,
+        "close": 1630.11,
         "volume": 2581100
       },
       {
         "date": "2026-10-09",
-        "open": 1685.0,
-        "high": 1700.0,
-        "low": 1685.0,
-        "close": 1695.0,
+        "open": 1630.11,
+        "high": 1644.62,
+        "low": 1630.11,
+        "close": 1639.78,
         "volume": 619800
       },
       {
         "date": "2026-10-12",
-        "open": 1695.0,
-        "high": 1705.0,
-        "low": 1670.0,
-        "close": 1690.0,
+        "open": 1639.78,
+        "high": 1649.46,
+        "low": 1615.6,
+        "close": 1634.94,
         "volume": 4083100
       },
       {
         "date": "2026-10-13",
-        "open": 1690.0,
-        "high": 1690.0,
-        "low": 1665.0,
-        "close": 1675.0,
+        "open": 1634.94,
+        "high": 1634.94,
+        "low": 1610.76,
+        "close": 1620.43,
         "volume": 2309100
       },
       {
         "date": "2026-10-14",
-        "open": 1675.0,
-        "high": 1695.0,
-        "low": 1675.0,
-        "close": 1680.0,
+        "open": 1620.43,
+        "high": 1639.78,
+        "low": 1620.43,
+        "close": 1625.27,
         "volume": 593300
       },
       {
         "date": "2026-10-15",
-        "open": 1680.0,
-        "high": 1690.0,
-        "low": 1665.0,
-        "close": 1680.0,
+        "open": 1625.27,
+        "high": 1634.94,
+        "low": 1610.76,
+        "close": 1625.27,
         "volume": 1550600
       },
       {
         "date": "2026-10-16",
-        "open": 1650.0,
-        "high": 1650.0,
-        "low": 1460.0,
-        "close": 1505.0,
+        "open": 1596.25,
+        "high": 1596.25,
+        "low": 1412.44,
+        "close": 1455.97,
         "volume": 15229100
       },
       {
         "date": "2026-10-19",
-        "open": 1495.0,
-        "high": 1495.0,
-        "low": 1435.0,
-        "close": 1460.0,
+        "open": 1446.3,
+        "high": 1446.3,
+        "low": 1388.25,
+        "close": 1412.44,
         "volume": 13147400
       },
       {
         "date": "2026-10-20",
-        "open": 1460.0,
-        "high": 1565.0,
-        "low": 1460.0,
-        "close": 1550.0,
+        "open": 1412.44,
+        "high": 1514.02,
+        "low": 1412.44,
+        "close": 1499.5,
         "volume": 4611100
       },
       {
         "date": "2026-10-21",
-        "open": 1550.0,
-        "high": 1935.0,
-        "low": 1530.0,
-        "close": 1725.0,
+        "open": 1499.5,
+        "high": 1871.96,
+        "low": 1480.16,
+        "close": 1668.8,
         "volume": 80449400
       },
       {
         "date": "2026-10-22",
-        "open": 1725.0,
-        "high": 1795.0,
-        "low": 1665.0,
-        "close": 1665.0,
+        "open": 1668.8,
+        "high": 1736.52,
+        "low": 1610.76,
+        "close": 1610.76,
         "volume": 33726100
       },
       {
         "date": "2026-10-23",
-        "open": 1645.0,
-        "high": 1665.0,
-        "low": 1620.0,
-        "close": 1650.0,
+        "open": 1591.41,
+        "high": 1610.76,
+        "low": 1567.22,
+        "close": 1596.25,
         "volume": 6945600
       },
       {
         "date": "2026-10-26",
-        "open": 1650.0,
-        "high": 1650.0,
-        "low": 1610.0,
-        "close": 1610.0,
+        "open": 1596.25,
+        "high": 1596.25,
+        "low": 1557.55,
+        "close": 1557.55,
         "volume": 6152200
       },
       {
         "date": "2026-10-27",
-        "open": 1610.0,
-        "high": 1650.0,
-        "low": 1525.0,
-        "close": 1525.0,
+        "open": 1557.55,
+        "high": 1596.25,
+        "low": 1475.32,
+        "close": 1475.32,
         "volume": 28690300
       },
       {
         "date": "2026-10-28",
-        "open": 1545.0,
-        "high": 1575.0,
-        "low": 1505.0,
-        "close": 1540.0,
+        "open": 1494.67,
+        "high": 1523.69,
+        "low": 1455.97,
+        "close": 1489.83,
         "volume": 12120400
       },
       {
         "date": "2026-10-29",
-        "open": 1550.0,
-        "high": 1555.0,
-        "low": 1500.0,
-        "close": 1505.0,
+        "open": 1499.5,
+        "high": 1504.34,
+        "low": 1451.13,
+        "close": 1455.97,
         "volume": 3505500
       },
       {
         "date": "2026-10-30",
-        "open": 1495.0,
-        "high": 1510.0,
-        "low": 1465.0,
-        "close": 1490.0,
+        "open": 1446.3,
+        "high": 1460.81,
+        "low": 1417.27,
+        "close": 1441.46,
         "volume": 7174700
       },
       {
         "date": "2026-11-02",
-        "open": 1490.0,
-        "high": 1495.0,
-        "low": 1470.0,
-        "close": 1485.0,
+        "open": 1441.46,
+        "high": 1446.3,
+        "low": 1422.11,
+        "close": 1436.62,
         "volume": 5269800
       },
       {
         "date": "2026-11-03",
-        "open": 1490.0,
-        "high": 1495.0,
-        "low": 1440.0,
-        "close": 1480.0,
+        "open": 1441.46,
+        "high": 1446.3,
+        "low": 1393.09,
+        "close": 1431.79,
         "volume": 8796500
       },
       {
         "date": "2026-11-04",
-        "open": 1460.0,
-        "high": 1470.0,
-        "low": 1440.0,
-        "close": 1460.0,
+        "open": 1412.44,
+        "high": 1422.11,
+        "low": 1393.09,
+        "close": 1412.44,
         "volume": 4684100
       },
       {
         "date": "2026-11-05",
-        "open": 1480.0,
-        "high": 1495.0,
-        "low": 1475.0,
-        "close": 1495.0,
+        "open": 1431.79,
+        "high": 1446.3,
+        "low": 1426.95,
+        "close": 1446.3,
         "volume": 3144400
       },
       {
         "date": "2026-11-06",
-        "open": 1485.0,
-        "high": 1490.0,
-        "low": 1455.0,
-        "close": 1490.0,
+        "open": 1436.62,
+        "high": 1441.46,
+        "low": 1407.6,
+        "close": 1441.46,
         "volume": 4600900
       },
       {
         "date": "2026-11-09",
-        "open": 1500.0,
-        "high": 1515.0,
-        "low": 1480.0,
-        "close": 1510.0,
+        "open": 1451.13,
+        "high": 1465.65,
+        "low": 1431.79,
+        "close": 1460.81,
         "volume": 2927600
       },
       {
         "date": "2026-11-10",
-        "open": 1510.0,
-        "high": 1525.0,
-        "low": 1500.0,
-        "close": 1510.0,
+        "open": 1460.81,
+        "high": 1475.32,
+        "low": 1451.13,
+        "close": 1460.81,
         "volume": 2372000
       },
       {
         "date": "2026-11-11",
-        "open": 1515.0,
-        "high": 1520.0,
-        "low": 1490.0,
-        "close": 1500.0,
+        "open": 1465.65,
+        "high": 1470.48,
+        "low": 1441.46,
+        "close": 1451.13,
         "volume": 2172200
       },
       {
         "date": "2026-11-12",
-        "open": 1505.0,
-        "high": 1530.0,
-        "low": 1505.0,
-        "close": 1520.0,
+        "open": 1455.97,
+        "high": 1480.16,
+        "low": 1455.97,
+        "close": 1470.48,
         "volume": 3803800
       },
       {
         "date": "2026-11-13",
-        "open": 1520.0,
-        "high": 1555.0,
-        "low": 1515.0,
-        "close": 1545.0,
+        "open": 1470.48,
+        "high": 1504.34,
+        "low": 1465.65,
+        "close": 1494.67,
         "volume": 3308700
       },
       {
         "date": "2026-11-16",
-        "open": 1555.0,
-        "high": 1575.0,
-        "low": 1540.0,
-        "close": 1565.0,
+        "open": 1504.34,
+        "high": 1523.69,
+        "low": 1489.83,
+        "close": 1514.02,
         "volume": 3683500
       },
       {
         "date": "2026-11-17",
-        "open": 1560.0,
-        "high": 1585.0,
-        "low": 1540.0,
-        "close": 1555.0,
+        "open": 1509.18,
+        "high": 1533.36,
+        "low": 1489.83,
+        "close": 1504.34,
         "volume": 3617000
       },
       {
         "date": "2026-11-18",
-        "open": 1555.0,
-        "high": 1595.0,
-        "low": 1550.0,
-        "close": 1550.0,
+        "open": 1504.34,
+        "high": 1543.04,
+        "low": 1499.5,
+        "close": 1499.5,
         "volume": 6139700
       },
       {
         "date": "2026-11-19",
-        "open": 1545.0,
-        "high": 1575.0,
-        "low": 1535.0,
-        "close": 1550.0,
+        "open": 1494.67,
+        "high": 1523.69,
+        "low": 1484.99,
+        "close": 1499.5,
         "volume": 4434200
       },
       {
         "date": "2026-11-20",
-        "open": 1550.0,
-        "high": 1590.0,
-        "low": 1530.0,
-        "close": 1590.0,
+        "open": 1499.5,
+        "high": 1538.2,
+        "low": 1480.16,
+        "close": 1538.2,
         "volume": 3995400
       },
       {
         "date": "2026-11-23",
-        "open": 1590.0,
-        "high": 1595.0,
-        "low": 1560.0,
-        "close": 1575.0,
+        "open": 1538.2,
+        "high": 1543.04,
+        "low": 1509.18,
+        "close": 1523.69,
         "volume": 2332400
       },
       {
         "date": "2026-11-24",
-        "open": 1585.0,
-        "high": 1645.0,
-        "low": 1585.0,
-        "close": 1630.0,
+        "open": 1533.36,
+        "high": 1591.41,
+        "low": 1533.36,
+        "close": 1576.9,
         "volume": 5514300
       },
       {
         "date": "2026-11-25",
-        "open": 1630.0,
-        "high": 1685.0,
-        "low": 1625.0,
-        "close": 1630.0,
+        "open": 1576.9,
+        "high": 1630.11,
+        "low": 1572.06,
+        "close": 1576.9,
         "volume": 4905100
       },
       {
         "date": "2026-11-26",
-        "open": 1630.0,
-        "high": 1640.0,
-        "low": 1595.0,
-        "close": 1595.0,
+        "open": 1576.9,
+        "high": 1586.57,
+        "low": 1543.04,
+        "close": 1543.04,
         "volume": 5488200
       },
       {
         "date": "2026-11-27",
-        "open": 1600.0,
-        "high": 1615.0,
-        "low": 1590.0,
-        "close": 1595.0,
+        "open": 1547.88,
+        "high": 1562.39,
+        "low": 1538.2,
+        "close": 1543.04,
         "volume": 2405400
       },
       {
         "date": "2026-11-30",
-        "open": 1595.0,
-        "high": 1610.0,
-        "low": 1580.0,
-        "close": 1585.0,
+        "open": 1543.04,
+        "high": 1557.55,
+        "low": 1528.53,
+        "close": 1533.36,
         "volume": 2268200
       },
       {
         "date": "2026-12-01",
-        "open": 1585.0,
-        "high": 1650.0,
-        "low": 1585.0,
-        "close": 1630.0,
+        "open": 1533.36,
+        "high": 1596.25,
+        "low": 1533.36,
+        "close": 1576.9,
         "volume": 4240100
       },
       {
         "date": "2026-12-02",
-        "open": 1635.0,
-        "high": 1650.0,
-        "low": 1630.0,
-        "close": 1635.0,
+        "open": 1581.74,
+        "high": 1596.25,
+        "low": 1576.9,
+        "close": 1581.74,
         "volume": 3759200
       },
       {
         "date": "2026-12-03",
-        "open": 1640.0,
-        "high": 1650.0,
-        "low": 1635.0,
-        "close": 1650.0,
+        "open": 1586.57,
+        "high": 1596.25,
+        "low": 1581.74,
+        "close": 1596.25,
         "volume": 2651600
       },
       {
         "date": "2026-12-04",
-        "open": 1650.0,
-        "high": 1670.0,
-        "low": 1635.0,
-        "close": 1660.0,
+        "open": 1596.25,
+        "high": 1615.6,
+        "low": 1581.74,
+        "close": 1605.92,
         "volume": 3014900
       },
       {
         "date": "2026-12-07",
-        "open": 1655.0,
-        "high": 1660.0,
-        "low": 1645.0,
-        "close": 1650.0,
+        "open": 1601.08,
+        "high": 1605.92,
+        "low": 1591.41,
+        "close": 1596.25,
         "volume": 2601200
       },
       {
         "date": "2026-12-08",
-        "open": 1650.0,
-        "high": 1660.0,
-        "low": 1645.0,
-        "close": 1655.0,
+        "open": 1596.25,
+        "high": 1605.92,
+        "low": 1591.41,
+        "close": 1601.08,
         "volume": 3051300
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1601.08,
+        "high": 1610.76,
+        "low": 1586.57,
+        "close": 1591.41,
+        "volume": 2995900
       }
     ]
   },
   {
     "ticker": "NISP",
     "category": "Financials",
-    "price": 1185.0,
-    "change": 0.0,
+    "price": 1175.0,
+    "change": -0.84,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1280.0,
-        "high": 1280.0,
-        "low": 1265.0,
-        "close": 1265.0,
-        "volume": 3442300
-      },
       {
         "date": "2026-09-17",
         "open": 1265.0,
@@ -21957,23 +21949,23 @@ const EMITEN_DATA = [
         "low": 1175.0,
         "close": 1185.0,
         "volume": 4321700
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1185.0,
+        "high": 1190.0,
+        "low": 1175.0,
+        "close": 1175.0,
+        "volume": 1027100
       }
     ]
   },
   {
     "ticker": "PNBN",
     "category": "Financials",
-    "price": 785.0,
-    "change": 0.0,
+    "price": 770.0,
+    "change": -1.91,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 900.0,
-        "high": 900.0,
-        "low": 885.0,
-        "close": 890.0,
-        "volume": 2367400
-      },
       {
         "date": "2026-09-17",
         "open": 890.0,
@@ -22445,23 +22437,23 @@ const EMITEN_DATA = [
         "low": 765.0,
         "close": 785.0,
         "volume": 2105500
+      },
+      {
+        "date": "2026-12-09",
+        "open": 785.0,
+        "high": 785.0,
+        "low": 765.0,
+        "close": 770.0,
+        "volume": 864000
       }
     ]
   },
   {
     "ticker": "ARTO",
     "category": "Financials",
-    "price": 540.0,
-    "change": 0.93,
+    "price": 520.0,
+    "change": -3.7,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 950.0,
-        "high": 950.0,
-        "low": 910.0,
-        "close": 910.0,
-        "volume": 22271700
-      },
       {
         "date": "2026-09-17",
         "open": 910.0,
@@ -22933,23 +22925,23 @@ const EMITEN_DATA = [
         "low": 530.0,
         "close": 540.0,
         "volume": 8070600
+      },
+      {
+        "date": "2026-12-09",
+        "open": 540.0,
+        "high": 540.0,
+        "low": 510.0,
+        "close": 520.0,
+        "volume": 5143300
       }
     ]
   },
   {
     "ticker": "BBYB",
     "category": "Financials",
-    "price": 163.0,
-    "change": -2.4,
+    "price": 157.0,
+    "change": -3.68,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 248.0,
-        "high": 252.0,
-        "low": 242.0,
-        "close": 242.0,
-        "volume": 14427800
-      },
       {
         "date": "2026-09-17",
         "open": 242.0,
@@ -23421,23 +23413,23 @@ const EMITEN_DATA = [
         "low": 163.0,
         "close": 163.0,
         "volume": 20543500
+      },
+      {
+        "date": "2026-12-09",
+        "open": 164.0,
+        "high": 165.0,
+        "low": 156.0,
+        "close": 157.0,
+        "volume": 25719900
       }
     ]
   },
   {
     "ticker": "BANK",
     "category": "Financials",
-    "price": 200.0,
-    "change": 1.52,
+    "price": 196.0,
+    "change": -2.0,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 264.0,
-        "high": 264.0,
-        "low": 258.0,
-        "close": 260.0,
-        "volume": 1373200
-      },
       {
         "date": "2026-09-17",
         "open": 260.0,
@@ -23909,23 +23901,23 @@ const EMITEN_DATA = [
         "low": 196.0,
         "close": 200.0,
         "volume": 557200
+      },
+      {
+        "date": "2026-12-09",
+        "open": 200.0,
+        "high": 200.0,
+        "low": 195.0,
+        "close": 196.0,
+        "volume": 912900
       }
     ]
   },
   {
     "ticker": "AGRO",
     "category": "Financials",
-    "price": 111.0,
-    "change": 0.0,
+    "price": 109.0,
+    "change": -1.8,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 148.0,
-        "high": 149.0,
-        "low": 145.0,
-        "close": 146.0,
-        "volume": 3731600
-      },
       {
         "date": "2026-09-17",
         "open": 147.0,
@@ -24397,23 +24389,23 @@ const EMITEN_DATA = [
         "low": 110.0,
         "close": 111.0,
         "volume": 615800
+      },
+      {
+        "date": "2026-12-09",
+        "open": 112.0,
+        "high": 112.0,
+        "low": 109.0,
+        "close": 109.0,
+        "volume": 2153600
       }
     ]
   },
   {
     "ticker": "BSIM",
     "category": "Financials",
-    "price": 715.0,
-    "change": -3.38,
+    "price": 700.0,
+    "change": -2.1,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1090.0,
-        "high": 1120.0,
-        "low": 1000.0,
-        "close": 1030.0,
-        "volume": 286500
-      },
       {
         "date": "2026-09-17",
         "open": 1030.0,
@@ -24885,6 +24877,14 @@ const EMITEN_DATA = [
         "low": 710.0,
         "close": 715.0,
         "volume": 42300
+      },
+      {
+        "date": "2026-12-09",
+        "open": 715.0,
+        "high": 715.0,
+        "low": 665.0,
+        "close": 700.0,
+        "volume": 38800
       }
     ]
   },
@@ -24894,14 +24894,6 @@ const EMITEN_DATA = [
     "price": 161.0,
     "change": 0.0,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 198.0,
-        "high": 198.0,
-        "low": 195.0,
-        "close": 195.0,
-        "volume": 737400
-      },
       {
         "date": "2026-09-17",
         "open": 196.0,
@@ -25373,23 +25365,23 @@ const EMITEN_DATA = [
         "low": 156.0,
         "close": 161.0,
         "volume": 701800
+      },
+      {
+        "date": "2026-12-09",
+        "open": 159.0,
+        "high": 161.0,
+        "low": 156.0,
+        "close": 161.0,
+        "volume": 2032300
       }
     ]
   },
   {
     "ticker": "EXCL",
     "category": "Tech/Infra",
-    "price": 1845.0,
-    "change": -1.34,
+    "price": 1875.0,
+    "change": 1.63,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 2550.0,
-        "high": 2600.0,
-        "low": 2530.0,
-        "close": 2540.0,
-        "volume": 5181800
-      },
       {
         "date": "2026-09-17",
         "open": 2540.0,
@@ -25861,23 +25853,23 @@ const EMITEN_DATA = [
         "low": 1810.0,
         "close": 1845.0,
         "volume": 16553000
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1840.0,
+        "high": 1885.0,
+        "low": 1830.0,
+        "close": 1875.0,
+        "volume": 7899600
       }
     ]
   },
   {
     "ticker": "ISAT",
     "category": "Tech/Infra",
-    "price": 1410.0,
-    "change": 0.0,
+    "price": 1400.0,
+    "change": -0.71,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 2390.0,
-        "high": 2400.0,
-        "low": 2350.0,
-        "close": 2360.0,
-        "volume": 32944000
-      },
       {
         "date": "2026-09-17",
         "open": 2360.0,
@@ -26349,23 +26341,23 @@ const EMITEN_DATA = [
         "low": 1405.0,
         "close": 1410.0,
         "volume": 32669700
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1415.0,
+        "high": 1420.0,
+        "low": 1390.0,
+        "close": 1400.0,
+        "volume": 24701400
       }
     ]
   },
   {
     "ticker": "TOWR",
     "category": "Tech/Infra",
-    "price": 368.0,
-    "change": -1.08,
+    "price": 362.0,
+    "change": -1.63,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 444.0,
-        "high": 452.0,
-        "low": 436.0,
-        "close": 436.0,
-        "volume": 28909600
-      },
       {
         "date": "2026-09-17",
         "open": 438.0,
@@ -26837,6 +26829,14 @@ const EMITEN_DATA = [
         "low": 366.0,
         "close": 368.0,
         "volume": 14331800
+      },
+      {
+        "date": "2026-12-09",
+        "open": 370.0,
+        "high": 374.0,
+        "low": 362.0,
+        "close": 362.0,
+        "volume": 10560900
       }
     ]
   },
@@ -26844,16 +26844,8 @@ const EMITEN_DATA = [
     "ticker": "TBIG",
     "category": "Tech/Infra",
     "price": 1430.0,
-    "change": 1.06,
+    "change": 0.0,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1455.0,
-        "high": 1455.0,
-        "low": 1435.0,
-        "close": 1435.0,
-        "volume": 72000
-      },
       {
         "date": "2026-09-17",
         "open": 1435.0,
@@ -27325,23 +27317,23 @@ const EMITEN_DATA = [
         "low": 1360.0,
         "close": 1430.0,
         "volume": 1347700
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1430.0,
+        "high": 1435.0,
+        "low": 1390.0,
+        "close": 1430.0,
+        "volume": 679200
       }
     ]
   },
   {
     "ticker": "MTEL",
     "category": "Tech/Infra",
-    "price": 244.0,
-    "change": -3.17,
+    "price": 242.0,
+    "change": -0.82,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 486.0,
-        "high": 492.0,
-        "low": 484.0,
-        "close": 484.0,
-        "volume": 14052500
-      },
       {
         "date": "2026-09-17",
         "open": 484.0,
@@ -27813,23 +27805,23 @@ const EMITEN_DATA = [
         "low": 244.0,
         "close": 244.0,
         "volume": 57775900
+      },
+      {
+        "date": "2026-12-09",
+        "open": 244.0,
+        "high": 248.0,
+        "low": 240.0,
+        "close": 242.0,
+        "volume": 42371100
       }
     ]
   },
   {
     "ticker": "EMTK",
     "category": "Tech/Infra",
-    "price": 268.0,
-    "change": -1.47,
+    "price": 254.0,
+    "change": -5.22,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 492.0,
-        "high": 496.0,
-        "low": 484.0,
-        "close": 484.0,
-        "volume": 24777600
-      },
       {
         "date": "2026-09-17",
         "open": 484.0,
@@ -28301,23 +28293,23 @@ const EMITEN_DATA = [
         "low": 268.0,
         "close": 268.0,
         "volume": 34096400
+      },
+      {
+        "date": "2026-12-09",
+        "open": 266.0,
+        "high": 270.0,
+        "low": 250.0,
+        "close": 254.0,
+        "volume": 111089600
       }
     ]
   },
   {
     "ticker": "SCMA",
     "category": "Tech/Infra",
-    "price": 141.0,
-    "change": -2.08,
+    "price": 136.0,
+    "change": -3.55,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 183.93,
-        "high": 186.76,
-        "low": 183.93,
-        "close": 183.93,
-        "volume": 23595900
-      },
       {
         "date": "2026-09-17",
         "open": 184.88,
@@ -28789,23 +28781,23 @@ const EMITEN_DATA = [
         "low": 141.0,
         "close": 141.0,
         "volume": 11880800
+      },
+      {
+        "date": "2026-12-09",
+        "open": 142.0,
+        "high": 142.0,
+        "low": 134.0,
+        "close": 136.0,
+        "volume": 49167400
       }
     ]
   },
   {
     "ticker": "BUKA",
     "category": "Tech/Infra",
-    "price": 107.0,
-    "change": 0.0,
+    "price": 106.0,
+    "change": -0.93,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 105.0,
-        "high": 106.0,
-        "low": 102.0,
-        "close": 103.0,
-        "volume": 99710400
-      },
       {
         "date": "2026-09-17",
         "open": 103.0,
@@ -29277,23 +29269,23 @@ const EMITEN_DATA = [
         "low": 106.0,
         "close": 107.0,
         "volume": 22546000
+      },
+      {
+        "date": "2026-12-09",
+        "open": 107.0,
+        "high": 108.0,
+        "low": 104.0,
+        "close": 106.0,
+        "volume": 22325100
       }
     ]
   },
   {
     "ticker": "WIFI",
     "category": "Tech/Infra",
-    "price": 860.0,
-    "change": 2.38,
+    "price": 805.0,
+    "change": -6.4,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1940.0,
-        "high": 1980.0,
-        "low": 1920.0,
-        "close": 1920.0,
-        "volume": 10376200
-      },
       {
         "date": "2026-09-17",
         "open": 1925.0,
@@ -29765,23 +29757,23 @@ const EMITEN_DATA = [
         "low": 840.0,
         "close": 860.0,
         "volume": 19503300
+      },
+      {
+        "date": "2026-12-09",
+        "open": 870.0,
+        "high": 870.0,
+        "low": 800.0,
+        "close": 805.0,
+        "volume": 40129100
       }
     ]
   },
   {
     "ticker": "CENT",
     "category": "Tech/Infra",
-    "price": 77.0,
-    "change": 2.67,
+    "price": 75.0,
+    "change": -2.6,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 112.0,
-        "high": 113.0,
-        "low": 104.0,
-        "close": 104.0,
-        "volume": 19051000
-      },
       {
         "date": "2026-09-17",
         "open": 104.0,
@@ -30253,23 +30245,23 @@ const EMITEN_DATA = [
         "low": 74.0,
         "close": 77.0,
         "volume": 4831100
+      },
+      {
+        "date": "2026-12-09",
+        "open": 77.0,
+        "high": 78.0,
+        "low": 73.0,
+        "close": 75.0,
+        "volume": 5307000
       }
     ]
   },
   {
     "ticker": "MLPT",
     "category": "Tech/Infra",
-    "price": 318.0,
-    "change": 0.63,
+    "price": 310.0,
+    "change": -2.52,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1135.0,
-        "high": 1250.0,
-        "low": 1130.0,
-        "close": 1160.0,
-        "volume": 4912900
-      },
       {
         "date": "2026-09-17",
         "open": 1165.0,
@@ -30741,6 +30733,14 @@ const EMITEN_DATA = [
         "low": 312.0,
         "close": 318.0,
         "volume": 1542600
+      },
+      {
+        "date": "2026-12-09",
+        "open": 318.0,
+        "high": 318.0,
+        "low": 300.0,
+        "close": 310.0,
+        "volume": 2581500
       }
     ]
   },
@@ -30748,16 +30748,8 @@ const EMITEN_DATA = [
     "ticker": "MTDL",
     "category": "Tech/Infra",
     "price": 418.0,
-    "change": -1.88,
+    "change": 0.0,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 510.0,
-        "high": 515.0,
-        "low": 505.0,
-        "close": 505.0,
-        "volume": 2137600
-      },
       {
         "date": "2026-09-17",
         "open": 505.0,
@@ -31229,23 +31221,23 @@ const EMITEN_DATA = [
         "low": 416.0,
         "close": 418.0,
         "volume": 384800
+      },
+      {
+        "date": "2026-12-09",
+        "open": 422.0,
+        "high": 422.0,
+        "low": 414.0,
+        "close": 418.0,
+        "volume": 263700
       }
     ]
   },
   {
     "ticker": "MYOR",
     "category": "Consumer/Health",
-    "price": 1515.0,
-    "change": 1.68,
+    "price": 1490.0,
+    "change": -1.65,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1495.0,
-        "high": 1500.0,
-        "low": 1485.0,
-        "close": 1490.0,
-        "volume": 10223800
-      },
       {
         "date": "2026-09-17",
         "open": 1490.0,
@@ -31717,23 +31709,23 @@ const EMITEN_DATA = [
         "low": 1485.0,
         "close": 1515.0,
         "volume": 3351700
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1515.0,
+        "high": 1515.0,
+        "low": 1485.0,
+        "close": 1490.0,
+        "volume": 3625000
       }
     ]
   },
   {
     "ticker": "CMRY",
     "category": "Consumer/Health",
-    "price": 4320.0,
-    "change": -0.23,
+    "price": 4360.0,
+    "change": 0.93,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 4550.0,
-        "high": 4620.0,
-        "low": 4480.0,
-        "close": 4480.0,
-        "volume": 3467800
-      },
       {
         "date": "2026-09-17",
         "open": 4480.0,
@@ -32205,23 +32197,23 @@ const EMITEN_DATA = [
         "low": 4300.0,
         "close": 4320.0,
         "volume": 721900
+      },
+      {
+        "date": "2026-12-09",
+        "open": 4330.0,
+        "high": 4410.0,
+        "low": 4300.0,
+        "close": 4360.0,
+        "volume": 1261500
       }
     ]
   },
   {
     "ticker": "ACES",
     "category": "Consumer/Health",
-    "price": 350.0,
-    "change": -2.23,
+    "price": 352.0,
+    "change": 0.57,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 354.0,
-        "high": 358.0,
-        "low": 340.0,
-        "close": 350.0,
-        "volume": 51471900
-      },
       {
         "date": "2026-09-17",
         "open": 352.0,
@@ -32693,23 +32685,23 @@ const EMITEN_DATA = [
         "low": 348.0,
         "close": 350.0,
         "volume": 10487300
+      },
+      {
+        "date": "2026-12-09",
+        "open": 350.0,
+        "high": 352.0,
+        "low": 346.0,
+        "close": 352.0,
+        "volume": 6730100
       }
     ]
   },
   {
     "ticker": "MAPI",
     "category": "Consumer/Health",
-    "price": 1025.0,
-    "change": 0.0,
+    "price": 1010.0,
+    "change": -1.46,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1380.0,
-        "high": 1410.0,
-        "low": 1350.0,
-        "close": 1380.0,
-        "volume": 6026500
-      },
       {
         "date": "2026-09-17",
         "open": 1380.0,
@@ -33181,6 +33173,14 @@ const EMITEN_DATA = [
         "low": 1025.0,
         "close": 1025.0,
         "volume": 2245900
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1025.0,
+        "high": 1035.0,
+        "low": 1000.0,
+        "close": 1010.0,
+        "volume": 4327800
       }
     ]
   },
@@ -33188,16 +33188,8 @@ const EMITEN_DATA = [
     "ticker": "MAPA",
     "category": "Consumer/Health",
     "price": 605.0,
-    "change": -1.63,
+    "change": 0.0,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 645.0,
-        "high": 660.0,
-        "low": 645.0,
-        "close": 645.0,
-        "volume": 7296700
-      },
       {
         "date": "2026-09-17",
         "open": 645.0,
@@ -33669,23 +33661,23 @@ const EMITEN_DATA = [
         "low": 605.0,
         "close": 605.0,
         "volume": 9484100
+      },
+      {
+        "date": "2026-12-09",
+        "open": 605.0,
+        "high": 615.0,
+        "low": 595.0,
+        "close": 605.0,
+        "volume": 4374900
       }
     ]
   },
   {
     "ticker": "RALS",
     "category": "Consumer/Health",
-    "price": 366.0,
-    "change": -0.54,
+    "price": 364.0,
+    "change": -0.55,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 388.0,
-        "high": 394.0,
-        "low": 386.0,
-        "close": 386.0,
-        "volume": 2697600
-      },
       {
         "date": "2026-09-17",
         "open": 384.0,
@@ -34157,23 +34149,23 @@ const EMITEN_DATA = [
         "low": 364.0,
         "close": 366.0,
         "volume": 1675300
+      },
+      {
+        "date": "2026-12-09",
+        "open": 366.0,
+        "high": 368.0,
+        "low": 364.0,
+        "close": 364.0,
+        "volume": 1456800
       }
     ]
   },
   {
     "ticker": "LPPF",
     "category": "Consumer/Health",
-    "price": 1650.0,
-    "change": -1.2,
+    "price": 1635.0,
+    "change": -0.91,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1625.0,
-        "high": 1635.0,
-        "low": 1610.0,
-        "close": 1615.0,
-        "volume": 1170600
-      },
       {
         "date": "2026-09-17",
         "open": 1615.0,
@@ -34645,23 +34637,23 @@ const EMITEN_DATA = [
         "low": 1640.0,
         "close": 1650.0,
         "volume": 2208200
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1650.0,
+        "high": 1655.0,
+        "low": 1635.0,
+        "close": 1635.0,
+        "volume": 1393900
       }
     ]
   },
   {
     "ticker": "ERAA",
     "category": "Consumer/Health",
-    "price": 520.0,
-    "change": -1.89,
+    "price": 510.0,
+    "change": -1.92,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 605.0,
-        "high": 610.0,
-        "low": 585.0,
-        "close": 595.0,
-        "volume": 61551100
-      },
       {
         "date": "2026-09-17",
         "open": 600.0,
@@ -35133,23 +35125,23 @@ const EMITEN_DATA = [
         "low": 515.0,
         "close": 520.0,
         "volume": 35960100
+      },
+      {
+        "date": "2026-12-09",
+        "open": 520.0,
+        "high": 525.0,
+        "low": 505.0,
+        "close": 510.0,
+        "volume": 26994200
       }
     ]
   },
   {
     "ticker": "MIKA",
     "category": "Consumer/Health",
-    "price": 1425.0,
-    "change": -1.04,
+    "price": 1390.0,
+    "change": -2.46,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1810.0,
-        "high": 1810.0,
-        "low": 1790.0,
-        "close": 1790.0,
-        "volume": 818900
-      },
       {
         "date": "2026-09-17",
         "open": 1790.0,
@@ -35621,23 +35613,23 @@ const EMITEN_DATA = [
         "low": 1420.0,
         "close": 1425.0,
         "volume": 3921200
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1425.0,
+        "high": 1430.0,
+        "low": 1390.0,
+        "close": 1390.0,
+        "volume": 1904400
       }
     ]
   },
   {
     "ticker": "HEAL",
     "category": "Consumer/Health",
-    "price": 450.0,
-    "change": 0.45,
+    "price": 448.0,
+    "change": -0.44,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 675.0,
-        "high": 680.0,
-        "low": 670.0,
-        "close": 675.0,
-        "volume": 8692500
-      },
       {
         "date": "2026-09-17",
         "open": 675.0,
@@ -36109,23 +36101,23 @@ const EMITEN_DATA = [
         "low": 444.0,
         "close": 450.0,
         "volume": 2771900
+      },
+      {
+        "date": "2026-12-09",
+        "open": 448.0,
+        "high": 454.0,
+        "low": 448.0,
+        "close": 448.0,
+        "volume": 4264600
       }
     ]
   },
   {
     "ticker": "SILO",
     "category": "Consumer/Health",
-    "price": 1620.0,
-    "change": -2.11,
+    "price": 1525.0,
+    "change": -5.86,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 2010.0,
-        "high": 2030.0,
-        "low": 2000.0,
-        "close": 2020.0,
-        "volume": 285000
-      },
       {
         "date": "2026-09-17",
         "open": 2000.0,
@@ -36597,23 +36589,23 @@ const EMITEN_DATA = [
         "low": 1605.0,
         "close": 1620.0,
         "volume": 1168700
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1615.0,
+        "high": 1615.0,
+        "low": 1520.0,
+        "close": 1525.0,
+        "volume": 805900
       }
     ]
   },
   {
     "ticker": "SIDO",
     "category": "Consumer/Health",
-    "price": 342.0,
-    "change": 1.79,
+    "price": 344.0,
+    "change": 0.58,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 341.27,
-        "high": 341.27,
-        "low": 337.39,
-        "close": 337.39,
-        "volume": 17763100
-      },
       {
         "date": "2026-09-17",
         "open": 337.39,
@@ -37085,23 +37077,23 @@ const EMITEN_DATA = [
         "low": 338.0,
         "close": 342.0,
         "volume": 10396400
+      },
+      {
+        "date": "2026-12-09",
+        "open": 342.0,
+        "high": 344.0,
+        "low": 340.0,
+        "close": 344.0,
+        "volume": 13422800
       }
     ]
   },
   {
     "ticker": "TSPC",
     "category": "Consumer/Health",
-    "price": 2260.0,
-    "change": 0.44,
+    "price": 2250.0,
+    "change": -0.44,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 2664.42,
-        "high": 2703.17,
-        "low": 2645.04,
-        "close": 2683.8,
-        "volume": 442900
-      },
       {
         "date": "2026-09-17",
         "open": 2683.8,
@@ -37573,6 +37565,14 @@ const EMITEN_DATA = [
         "low": 2250.0,
         "close": 2260.0,
         "volume": 238600
+      },
+      {
+        "date": "2026-12-09",
+        "open": 2270.0,
+        "high": 2280.0,
+        "low": 2230.0,
+        "close": 2250.0,
+        "volume": 709300
       }
     ]
   },
@@ -37580,16 +37580,8 @@ const EMITEN_DATA = [
     "ticker": "KAEF",
     "category": "Consumer/Health",
     "price": 348.0,
-    "change": -0.57,
+    "change": 0.0,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 440.0,
-        "high": 450.0,
-        "low": 440.0,
-        "close": 442.0,
-        "volume": 1058800
-      },
       {
         "date": "2026-09-17",
         "open": 440.0,
@@ -38061,23 +38053,23 @@ const EMITEN_DATA = [
         "low": 344.0,
         "close": 348.0,
         "volume": 311600
+      },
+      {
+        "date": "2026-12-09",
+        "open": 348.0,
+        "high": 350.0,
+        "low": 340.0,
+        "close": 348.0,
+        "volume": 75300
       }
     ]
   },
   {
     "ticker": "CLEO",
     "category": "Consumer/Health",
-    "price": 352.0,
-    "change": 0.57,
+    "price": 336.0,
+    "change": -4.55,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 428.0,
-        "high": 440.0,
-        "low": 422.0,
-        "close": 422.0,
-        "volume": 16799500
-      },
       {
         "date": "2026-09-17",
         "open": 422.0,
@@ -38549,23 +38541,23 @@ const EMITEN_DATA = [
         "low": 348.0,
         "close": 352.0,
         "volume": 2977000
+      },
+      {
+        "date": "2026-12-09",
+        "open": 350.0,
+        "high": 352.0,
+        "low": 332.0,
+        "close": 336.0,
+        "volume": 5909800
       }
     ]
   },
   {
     "ticker": "ULTJ",
     "category": "Consumer/Health",
-    "price": 2000.0,
-    "change": 0.25,
+    "price": 1995.0,
+    "change": -0.25,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1772.26,
-        "high": 1858.02,
-        "low": 1738.92,
-        "close": 1791.32,
-        "volume": 30471500
-      },
       {
         "date": "2026-09-17",
         "open": 1781.79,
@@ -39037,23 +39029,23 @@ const EMITEN_DATA = [
         "low": 1995.0,
         "close": 2000.0,
         "volume": 2350500
+      },
+      {
+        "date": "2026-12-09",
+        "open": 2000.0,
+        "high": 2010.0,
+        "low": 1990.0,
+        "close": 1995.0,
+        "volume": 2930200
       }
     ]
   },
   {
     "ticker": "BSDE",
     "category": "Property",
-    "price": 402.0,
-    "change": -1.47,
+    "price": 400.0,
+    "change": -0.5,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 640.0,
-        "high": 645.0,
-        "low": 630.0,
-        "close": 635.0,
-        "volume": 7053900
-      },
       {
         "date": "2026-09-17",
         "open": 635.0,
@@ -39525,23 +39517,23 @@ const EMITEN_DATA = [
         "low": 400.0,
         "close": 402.0,
         "volume": 23555400
+      },
+      {
+        "date": "2026-12-09",
+        "open": 402.0,
+        "high": 410.0,
+        "low": 398.0,
+        "close": 400.0,
+        "volume": 17901200
       }
     ]
   },
   {
     "ticker": "CTRA",
     "category": "Property",
-    "price": 452.0,
-    "change": -1.31,
+    "price": 450.0,
+    "change": -0.44,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 615.0,
-        "high": 615.0,
-        "low": 600.0,
-        "close": 600.0,
-        "volume": 8686900
-      },
       {
         "date": "2026-09-17",
         "open": 600.0,
@@ -40013,23 +40005,23 @@ const EMITEN_DATA = [
         "low": 448.0,
         "close": 452.0,
         "volume": 44987000
+      },
+      {
+        "date": "2026-12-09",
+        "open": 452.0,
+        "high": 462.0,
+        "low": 450.0,
+        "close": 450.0,
+        "volume": 30488700
       }
     ]
   },
   {
     "ticker": "PWON",
     "category": "Property",
-    "price": 308.0,
+    "price": 306.0,
     "change": -0.65,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 272.0,
-        "high": 274.0,
-        "low": 268.0,
-        "close": 268.0,
-        "volume": 32780600
-      },
       {
         "date": "2026-09-17",
         "open": 270.0,
@@ -40501,23 +40493,23 @@ const EMITEN_DATA = [
         "low": 306.0,
         "close": 308.0,
         "volume": 11560500
+      },
+      {
+        "date": "2026-12-09",
+        "open": 308.0,
+        "high": 310.0,
+        "low": 302.0,
+        "close": 306.0,
+        "volume": 20313300
       }
     ]
   },
   {
     "ticker": "SMRA",
     "category": "Property",
-    "price": 264.0,
-    "change": -1.49,
+    "price": 256.0,
+    "change": -3.03,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 284.0,
-        "high": 304.0,
-        "low": 284.0,
-        "close": 288.0,
-        "volume": 112018300
-      },
       {
         "date": "2026-09-17",
         "open": 288.0,
@@ -40989,6 +40981,14 @@ const EMITEN_DATA = [
         "low": 264.0,
         "close": 264.0,
         "volume": 5766000
+      },
+      {
+        "date": "2026-12-09",
+        "open": 264.0,
+        "high": 266.0,
+        "low": 256.0,
+        "close": 256.0,
+        "volume": 9808600
       }
     ]
   },
@@ -40996,16 +40996,8 @@ const EMITEN_DATA = [
     "ticker": "ASRI",
     "category": "Property",
     "price": 94.0,
-    "change": -1.05,
+    "change": 0.0,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 125.0,
-        "high": 127.0,
-        "low": 125.0,
-        "close": 126.0,
-        "volume": 7280100
-      },
       {
         "date": "2026-09-17",
         "open": 126.0,
@@ -41477,6 +41469,14 @@ const EMITEN_DATA = [
         "low": 93.0,
         "close": 94.0,
         "volume": 12107600
+      },
+      {
+        "date": "2026-12-09",
+        "open": 94.0,
+        "high": 95.0,
+        "low": 93.0,
+        "close": 94.0,
+        "volume": 4224900
       }
     ]
   },
@@ -41486,14 +41486,6 @@ const EMITEN_DATA = [
     "price": 133.0,
     "change": 0.0,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 133.0,
-        "high": 133.0,
-        "low": 133.0,
-        "close": 133.0,
-        "volume": 0
-      },
       {
         "date": "2026-09-17",
         "open": 133.0,
@@ -41965,6 +41957,14 @@ const EMITEN_DATA = [
         "low": 133.0,
         "close": 133.0,
         "volume": 0
+      },
+      {
+        "date": "2026-12-09",
+        "open": 133.0,
+        "high": 133.0,
+        "low": 133.0,
+        "close": 133.0,
+        "volume": 0
       }
     ]
   },
@@ -41974,14 +41974,6 @@ const EMITEN_DATA = [
     "price": 161.0,
     "change": 0.0,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 198.0,
-        "high": 199.0,
-        "low": 195.0,
-        "close": 195.0,
-        "volume": 4787500
-      },
       {
         "date": "2026-09-17",
         "open": 195.0,
@@ -42453,6 +42445,14 @@ const EMITEN_DATA = [
         "low": 161.0,
         "close": 161.0,
         "volume": 0
+      },
+      {
+        "date": "2026-12-09",
+        "open": 161.0,
+        "high": 161.0,
+        "low": 161.0,
+        "close": 161.0,
+        "volume": 0
       }
     ]
   },
@@ -42462,14 +42462,6 @@ const EMITEN_DATA = [
     "price": 204.0,
     "change": 0.0,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 204.0,
-        "high": 204.0,
-        "low": 204.0,
-        "close": 204.0,
-        "volume": 0
-      },
       {
         "date": "2026-09-17",
         "open": 204.0,
@@ -42941,23 +42933,23 @@ const EMITEN_DATA = [
         "low": 204.0,
         "close": 204.0,
         "volume": 0
+      },
+      {
+        "date": "2026-12-09",
+        "open": 204.0,
+        "high": 204.0,
+        "low": 204.0,
+        "close": 204.0,
+        "volume": 0
       }
     ]
   },
   {
     "ticker": "TOTL",
     "category": "Property",
-    "price": 1135.0,
-    "change": 0.44,
+    "price": 1110.0,
+    "change": -2.2,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1514.78,
-        "high": 1543.91,
-        "low": 1466.23,
-        "close": 1490.51,
-        "volume": 5470700
-      },
       {
         "date": "2026-09-17",
         "open": 1490.51,
@@ -43429,23 +43421,23 @@ const EMITEN_DATA = [
         "low": 1125.0,
         "close": 1135.0,
         "volume": 1207000
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1140.0,
+        "high": 1140.0,
+        "low": 1100.0,
+        "close": 1110.0,
+        "volume": 2068200
       }
     ]
   },
   {
     "ticker": "DILD",
     "category": "Property",
-    "price": 105.0,
-    "change": -0.94,
+    "price": 104.0,
+    "change": -0.95,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 117.0,
-        "high": 118.0,
-        "low": 115.0,
-        "close": 115.0,
-        "volume": 9304100
-      },
       {
         "date": "2026-09-17",
         "open": 115.0,
@@ -43917,23 +43909,23 @@ const EMITEN_DATA = [
         "low": 103.0,
         "close": 105.0,
         "volume": 11154500
+      },
+      {
+        "date": "2026-12-09",
+        "open": 105.0,
+        "high": 106.0,
+        "low": 103.0,
+        "close": 104.0,
+        "volume": 3101100
       }
     ]
   },
   {
     "ticker": "JGLE",
     "category": "Property",
-    "price": 30.0,
-    "change": -3.23,
+    "price": 28.0,
+    "change": -6.67,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 75.0,
-        "high": 77.0,
-        "low": 71.0,
-        "close": 72.0,
-        "volume": 282260700
-      },
       {
         "date": "2026-09-17",
         "open": 72.0,
@@ -44405,23 +44397,23 @@ const EMITEN_DATA = [
         "low": 29.0,
         "close": 30.0,
         "volume": 102365400
+      },
+      {
+        "date": "2026-12-09",
+        "open": 30.0,
+        "high": 30.0,
+        "low": 28.0,
+        "close": 28.0,
+        "volume": 68831500
       }
     ]
   },
   {
     "ticker": "SMGR",
     "category": "Industrial/Agro",
-    "price": 1585.0,
-    "change": 0.32,
+    "price": 1540.0,
+    "change": -2.84,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1585.0,
-        "high": 1625.0,
-        "low": 1585.0,
-        "close": 1585.0,
-        "volume": 13419400
-      },
       {
         "date": "2026-09-17",
         "open": 1590.0,
@@ -44893,23 +44885,23 @@ const EMITEN_DATA = [
         "low": 1555.0,
         "close": 1585.0,
         "volume": 6596400
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1580.0,
+        "high": 1585.0,
+        "low": 1535.0,
+        "close": 1540.0,
+        "volume": 7181000
       }
     ]
   },
   {
     "ticker": "INTP",
     "category": "Industrial/Agro",
-    "price": 6225.0,
-    "change": -0.4,
+    "price": 6175.0,
+    "change": -0.8,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 5250.0,
-        "high": 5350.0,
-        "low": 5200.0,
-        "close": 5225.0,
-        "volume": 889900
-      },
       {
         "date": "2026-09-17",
         "open": 5250.0,
@@ -45381,23 +45373,23 @@ const EMITEN_DATA = [
         "low": 6150.0,
         "close": 6225.0,
         "volume": 511700
+      },
+      {
+        "date": "2026-12-09",
+        "open": 6175.0,
+        "high": 6275.0,
+        "low": 6175.0,
+        "close": 6175.0,
+        "volume": 431600
       }
     ]
   },
   {
     "ticker": "UNTR",
     "category": "Industrial/Agro",
-    "price": 25000.0,
-    "change": 2.56,
+    "price": 25175.0,
+    "change": 0.7,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 25818.77,
-        "high": 25916.94,
-        "low": 25524.26,
-        "close": 25597.88,
-        "volume": 3413600
-      },
       {
         "date": "2026-09-17",
         "open": 25548.8,
@@ -45869,23 +45861,23 @@ const EMITEN_DATA = [
         "low": 24325.0,
         "close": 25000.0,
         "volume": 1229900
+      },
+      {
+        "date": "2026-12-09",
+        "open": 25000.0,
+        "high": 25450.0,
+        "low": 24975.0,
+        "close": 25175.0,
+        "volume": 1931200
       }
     ]
   },
   {
     "ticker": "AUTO",
     "category": "Industrial/Agro",
-    "price": 2840.0,
-    "change": -2.07,
+    "price": 2800.0,
+    "change": -1.41,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 3288.54,
-        "high": 3298.33,
-        "low": 3239.61,
-        "close": 3259.18,
-        "volume": 3093200
-      },
       {
         "date": "2026-09-17",
         "open": 3259.18,
@@ -46357,23 +46349,23 @@ const EMITEN_DATA = [
         "low": 2820.0,
         "close": 2840.0,
         "volume": 2177800
+      },
+      {
+        "date": "2026-12-09",
+        "open": 2840.0,
+        "high": 2890.0,
+        "low": 2780.0,
+        "close": 2800.0,
+        "volume": 4163400
       }
     ]
   },
   {
     "ticker": "GJTL",
     "category": "Industrial/Agro",
-    "price": 1130.0,
-    "change": -0.44,
+    "price": 1110.0,
+    "change": -1.77,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1345.0,
-        "high": 1360.0,
-        "low": 1325.0,
-        "close": 1330.0,
-        "volume": 2010200
-      },
       {
         "date": "2026-09-17",
         "open": 1330.0,
@@ -46845,23 +46837,23 @@ const EMITEN_DATA = [
         "low": 1125.0,
         "close": 1130.0,
         "volume": 1646000
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1130.0,
+        "high": 1135.0,
+        "low": 1100.0,
+        "close": 1110.0,
+        "volume": 2475700
       }
     ]
   },
   {
     "ticker": "SMSM",
     "category": "Industrial/Agro",
-    "price": 1680.0,
-    "change": -0.3,
+    "price": 1660.0,
+    "change": -1.19,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1677.81,
-        "high": 1677.81,
-        "low": 1663.22,
-        "close": 1668.09,
-        "volume": 2547200
-      },
       {
         "date": "2026-09-17",
         "open": 1663.22,
@@ -47333,23 +47325,23 @@ const EMITEN_DATA = [
         "low": 1680.0,
         "close": 1680.0,
         "volume": 1034100
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1690.0,
+        "high": 1690.0,
+        "low": 1655.0,
+        "close": 1660.0,
+        "volume": 1065700
       }
     ]
   },
   {
     "ticker": "MAIN",
     "category": "Industrial/Agro",
-    "price": 535.0,
-    "change": -0.93,
+    "price": 520.0,
+    "change": -2.8,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 665.0,
-        "high": 680.0,
-        "low": 660.0,
-        "close": 665.0,
-        "volume": 2377400
-      },
       {
         "date": "2026-09-17",
         "open": 665.0,
@@ -47821,23 +47813,23 @@ const EMITEN_DATA = [
         "low": 535.0,
         "close": 535.0,
         "volume": 130800
+      },
+      {
+        "date": "2026-12-09",
+        "open": 540.0,
+        "high": 540.0,
+        "low": 510.0,
+        "close": 520.0,
+        "volume": 522200
       }
     ]
   },
   {
     "ticker": "JPFA",
     "category": "Industrial/Agro",
-    "price": 1385.0,
-    "change": -1.42,
+    "price": 1380.0,
+    "change": -0.36,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 2166.22,
-        "high": 2194.59,
-        "low": 2147.3,
-        "close": 2175.68,
-        "volume": 7931300
-      },
       {
         "date": "2026-09-17",
         "open": 2175.68,
@@ -48309,23 +48301,23 @@ const EMITEN_DATA = [
         "low": 1380.0,
         "close": 1385.0,
         "volume": 27134600
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1390.0,
+        "high": 1400.0,
+        "low": 1370.0,
+        "close": 1380.0,
+        "volume": 13961800
       }
     ]
   },
   {
     "ticker": "TAPG",
     "category": "Industrial/Agro",
-    "price": 1735.0,
-    "change": -0.57,
+    "price": 1685.0,
+    "change": -2.88,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 2147.84,
-        "high": 2157.47,
-        "low": 2099.68,
-        "close": 2128.58,
-        "volume": 11037100
-      },
       {
         "date": "2026-09-17",
         "open": 2118.95,
@@ -48797,23 +48789,23 @@ const EMITEN_DATA = [
         "low": 1715.0,
         "close": 1735.0,
         "volume": 7530600
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1735.0,
+        "high": 1735.0,
+        "low": 1665.0,
+        "close": 1685.0,
+        "volume": 12359400
       }
     ]
   },
   {
     "ticker": "DSNG",
     "category": "Industrial/Agro",
-    "price": 1350.0,
-    "change": 1.89,
+    "price": 1335.0,
+    "change": -1.11,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1600.0,
-        "high": 1635.0,
-        "low": 1580.0,
-        "close": 1595.0,
-        "volume": 7676600
-      },
       {
         "date": "2026-09-17",
         "open": 1595.0,
@@ -49285,23 +49277,23 @@ const EMITEN_DATA = [
         "low": 1300.0,
         "close": 1350.0,
         "volume": 655500
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1360.0,
+        "high": 1360.0,
+        "low": 1325.0,
+        "close": 1335.0,
+        "volume": 486000
       }
     ]
   },
   {
     "ticker": "SSMS",
     "category": "Industrial/Agro",
-    "price": 970.0,
-    "change": 2.11,
+    "price": 930.0,
+    "change": -4.12,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1016.53,
-        "high": 1025.98,
-        "low": 969.25,
-        "close": 983.43,
-        "volume": 9723800
-      },
       {
         "date": "2026-09-17",
         "open": 978.7,
@@ -49773,23 +49765,23 @@ const EMITEN_DATA = [
         "low": 940.0,
         "close": 970.0,
         "volume": 2575300
+      },
+      {
+        "date": "2026-12-09",
+        "open": 960.0,
+        "high": 970.0,
+        "low": 915.0,
+        "close": 930.0,
+        "volume": 1711400
       }
     ]
   },
   {
     "ticker": "LSIP",
     "category": "Industrial/Agro",
-    "price": 1515.0,
-    "change": -2.26,
+    "price": 1505.0,
+    "change": -0.66,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 1680.0,
-        "high": 1740.0,
-        "low": 1680.0,
-        "close": 1710.0,
-        "volume": 15181100
-      },
       {
         "date": "2026-09-17",
         "open": 1710.0,
@@ -50261,23 +50253,23 @@ const EMITEN_DATA = [
         "low": 1510.0,
         "close": 1515.0,
         "volume": 4492500
+      },
+      {
+        "date": "2026-12-09",
+        "open": 1515.0,
+        "high": 1535.0,
+        "low": 1500.0,
+        "close": 1505.0,
+        "volume": 3320500
       }
     ]
   },
   {
     "ticker": "AALI",
     "category": "Industrial/Agro",
-    "price": 9450.0,
-    "change": -1.82,
+    "price": 9275.0,
+    "change": -1.85,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 8240.62,
-        "high": 8386.47,
-        "low": 8216.31,
-        "close": 8386.47,
-        "volume": 2577900
-      },
       {
         "date": "2026-09-17",
         "open": 8386.47,
@@ -50749,23 +50741,23 @@ const EMITEN_DATA = [
         "low": 9450.0,
         "close": 9450.0,
         "volume": 696700
+      },
+      {
+        "date": "2026-12-09",
+        "open": 9375.0,
+        "high": 9450.0,
+        "low": 9275.0,
+        "close": 9275.0,
+        "volume": 491200
       }
     ]
   },
   {
     "ticker": "ASSA",
     "category": "Industrial/Agro",
-    "price": 482.0,
-    "change": -0.41,
+    "price": 470.0,
+    "change": -2.49,
     "history": [
-      {
-        "date": "2026-09-16",
-        "open": 577.14,
-        "high": 586.76,
-        "low": 572.33,
-        "close": 577.14,
-        "volume": 9036900
-      },
       {
         "date": "2026-09-17",
         "open": 581.95,
@@ -51237,6 +51229,14 @@ const EMITEN_DATA = [
         "low": 482.0,
         "close": 482.0,
         "volume": 5739600
+      },
+      {
+        "date": "2026-12-09",
+        "open": 482.0,
+        "high": 486.0,
+        "low": 470.0,
+        "close": 470.0,
+        "volume": 6294500
       }
     ]
   }
