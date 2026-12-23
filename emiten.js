@@ -7,14 +7,6 @@ const EMITEN_DATA = [
     "change": -100.0,
     "history": [
       {
-        "date": "2026-09-30",
-        "open": 6064.42,
-        "high": 6114.12,
-        "low": 6014.71,
-        "close": 6039.56,
-        "volume": 221335700
-      },
-      {
         "date": "2026-10-01",
         "open": 6014.71,
         "high": 6114.12,
@@ -480,11 +472,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 5975.0,
+        "high": 5975.0,
+        "low": 5875.0,
+        "close": 5975.0,
+        "volume": 60630400
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 60630400
+        "volume": 97035900
       }
     ]
   },
@@ -494,14 +494,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 3180.0,
-        "high": 3240.0,
-        "low": 3140.0,
-        "close": 3140.0,
-        "volume": 181840000
-      },
       {
         "date": "2026-10-01",
         "open": 3140.0,
@@ -968,11 +960,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 2990.0,
+        "high": 3000.0,
+        "low": 2950.0,
+        "close": 2970.0,
+        "volume": 149559500
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 149559500
+        "volume": 143867200
       }
     ]
   },
@@ -982,14 +982,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 4050.0,
-        "high": 4100.0,
-        "low": 4010.0,
-        "close": 4010.0,
-        "volume": 171069100
-      },
       {
         "date": "2026-10-01",
         "open": 4010.0,
@@ -1456,11 +1448,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 3950.0,
+        "high": 3960.0,
+        "low": 3900.0,
+        "close": 3960.0,
+        "volume": 82626600
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 82626600
+        "volume": 47109700
       }
     ]
   },
@@ -1470,14 +1470,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 3460.0,
-        "high": 3480.0,
-        "low": 3390.0,
-        "close": 3390.0,
-        "volume": 66595300
-      },
       {
         "date": "2026-10-01",
         "open": 3400.0,
@@ -1944,11 +1936,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 3300.0,
+        "high": 3310.0,
+        "low": 3250.0,
+        "close": 3300.0,
+        "volume": 43796900
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 43796900
+        "volume": 26563500
       }
     ]
   },
@@ -1958,14 +1958,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 2350.0,
-        "high": 2380.0,
-        "low": 2270.0,
-        "close": 2290.0,
-        "volume": 346746900
-      },
       {
         "date": "2026-10-01",
         "open": 2250.0,
@@ -2432,11 +2424,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 2170.0,
+        "high": 2170.0,
+        "low": 2150.0,
+        "close": 2160.0,
+        "volume": 56597900
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 56597900
+        "volume": 33528800
       }
     ]
   },
@@ -2446,14 +2446,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 4604.24,
-        "high": 4682.61,
-        "low": 4506.28,
-        "close": 4506.28,
-        "volume": 74750800
-      },
       {
         "date": "2026-10-01",
         "open": 4516.07,
@@ -2920,11 +2912,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 5650.0,
+        "high": 5650.0,
+        "low": 5575.0,
+        "close": 5600.0,
+        "volume": 29583000
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 29583000
+        "volume": 35389600
       }
     ]
   },
@@ -2934,14 +2934,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1572.32,
-        "high": 1577.12,
-        "low": 1557.89,
-        "close": 1557.89,
-        "volume": 12936000
-      },
       {
         "date": "2026-10-01",
         "open": 1557.89,
@@ -3408,11 +3400,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1410.0,
+        "high": 1425.0,
+        "low": 1400.0,
+        "close": 1400.0,
+        "volume": 5451000
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 5451000
+        "volume": 16527000
       }
     ]
   },
@@ -3422,14 +3422,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 6675.0,
-        "high": 6750.0,
-        "low": 6550.0,
-        "close": 6675.0,
-        "volume": 6935900
-      },
       {
         "date": "2026-10-01",
         "open": 6700.0,
@@ -3896,11 +3888,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 6850.0,
+        "high": 7000.0,
+        "low": 6825.0,
+        "close": 6925.0,
+        "volume": 3298700
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 3298700
+        "volume": 2445700
       }
     ]
   },
@@ -3910,14 +3910,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 6700.0,
-        "high": 6925.0,
-        "low": 6700.0,
-        "close": 6725.0,
-        "volume": 6248900
-      },
       {
         "date": "2026-10-01",
         "open": 6700.0,
@@ -4384,11 +4376,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 7275.0,
+        "high": 7350.0,
+        "low": 7250.0,
+        "close": 7250.0,
+        "volume": 2667200
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 2667200
+        "volume": 2814600
       }
     ]
   },
@@ -4398,14 +4398,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1309.63,
-        "high": 1339.28,
-        "low": 1304.69,
-        "close": 1304.69,
-        "volume": 45773100
-      },
       {
         "date": "2026-10-01",
         "open": 1329.4,
@@ -4872,11 +4864,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1050.0,
+        "high": 1075.0,
+        "low": 1040.0,
+        "close": 1075.0,
+        "volume": 25751000
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 25751000
+        "volume": 24558000
       }
     ]
   },
@@ -4886,14 +4886,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1735.0,
-        "high": 1805.0,
-        "low": 1725.0,
-        "close": 1735.0,
-        "volume": 115085800
-      },
       {
         "date": "2026-10-01",
         "open": 1735.0,
@@ -5360,11 +5352,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1260.0,
+        "high": 1310.0,
+        "low": 1260.0,
+        "close": 1295.0,
+        "volume": 73584700
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 73584700
+        "volume": 72945900
       }
     ]
   },
@@ -5374,14 +5374,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 2920.0,
-        "high": 2970.0,
-        "low": 2900.0,
-        "close": 2900.0,
-        "volume": 4574900
-      },
       {
         "date": "2026-10-01",
         "open": 2860.0,
@@ -5848,11 +5840,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 2830.0,
+        "high": 2920.0,
+        "low": 2780.0,
+        "close": 2920.0,
+        "volume": 55952700
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 55952700
+        "volume": 78421200
       }
     ]
   },
@@ -5862,14 +5862,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 11950.0,
-        "high": 12175.0,
-        "low": 11800.0,
-        "close": 11800.0,
-        "volume": 1086700
-      },
       {
         "date": "2026-10-01",
         "open": 11800.0,
@@ -6336,11 +6328,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 8500.0,
+        "high": 8550.0,
+        "low": 8400.0,
+        "close": 8425.0,
+        "volume": 157100
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 157100
+        "volume": 246400
       }
     ]
   },
@@ -6350,14 +6350,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 2970.0,
-        "high": 3030.0,
-        "low": 2960.0,
-        "close": 2960.0,
-        "volume": 20208300
-      },
       {
         "date": "2026-10-01",
         "open": 2990.0,
@@ -6824,11 +6816,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 2150.0,
+        "high": 2160.0,
+        "low": 2130.0,
+        "close": 2140.0,
+        "volume": 4047000
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 4047000
+        "volume": 6167800
       }
     ]
   },
@@ -6838,14 +6838,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 32.0,
-        "high": 32.0,
-        "low": 32.0,
-        "close": 32.0,
-        "volume": 857223700
-      },
       {
         "date": "2026-10-01",
         "open": 28.0,
@@ -7312,11 +7304,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 24.0,
+        "high": 25.0,
+        "low": 23.0,
+        "close": 24.0,
+        "volume": 2988833300
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 2988833300
+        "volume": 2838261600
       }
     ]
   },
@@ -7326,14 +7326,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 725.0,
-        "high": 745.0,
-        "low": 725.0,
-        "close": 730.0,
-        "volume": 64027600
-      },
       {
         "date": "2026-10-01",
         "open": 720.0,
@@ -7800,11 +7792,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 760.0,
+        "high": 780.0,
+        "low": 755.0,
+        "close": 775.0,
+        "volume": 13099900
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 13099900
+        "volume": 12111800
       }
     ]
   },
@@ -7814,14 +7814,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 2265.97,
-        "high": 2302.52,
-        "low": 2220.29,
-        "close": 2220.29,
-        "volume": 32611900
-      },
       {
         "date": "2026-10-01",
         "open": 2220.29,
@@ -8288,11 +8280,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 2380.0,
+        "high": 2390.0,
+        "low": 2360.0,
+        "close": 2370.0,
+        "volume": 15709500
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 15709500
+        "volume": 22498700
       }
     ]
   },
@@ -8302,14 +8302,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 3110.0,
-        "high": 3160.0,
-        "low": 3090.0,
-        "close": 3120.0,
-        "volume": 28016200
-      },
       {
         "date": "2026-10-01",
         "open": 3130.0,
@@ -8776,11 +8768,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 2940.0,
+        "high": 2950.0,
+        "low": 2850.0,
+        "close": 2870.0,
+        "volume": 10190300
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 10190300
+        "volume": 8102700
       }
     ]
   },
@@ -8790,14 +8790,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 24975.0,
-        "high": 25575.0,
-        "low": 24975.0,
-        "close": 25200.0,
-        "volume": 756500
-      },
       {
         "date": "2026-10-01",
         "open": 25225.0,
@@ -9264,11 +9256,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 25000.0,
+        "high": 25025.0,
+        "low": 24900.0,
+        "close": 24925.0,
+        "volume": 345700
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 345700
+        "volume": 2474900
       }
     ]
   },
@@ -9278,14 +9278,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1450.0,
-        "high": 1465.0,
-        "low": 1390.0,
-        "close": 1390.0,
-        "volume": 60480600
-      },
       {
         "date": "2026-10-01",
         "open": 1405.0,
@@ -9752,11 +9744,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1130.0,
+        "high": 1135.0,
+        "low": 1095.0,
+        "close": 1110.0,
+        "volume": 29609000
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 29609000
+        "volume": 19713600
       }
     ]
   },
@@ -9766,14 +9766,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 3160.0,
-        "high": 3270.0,
-        "low": 3150.0,
-        "close": 3200.0,
-        "volume": 105128000
-      },
       {
         "date": "2026-10-01",
         "open": 3200.0,
@@ -10240,11 +10232,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 2570.0,
+        "high": 2570.0,
+        "low": 2520.0,
+        "close": 2530.0,
+        "volume": 18289100
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 18289100
+        "volume": 21816400
       }
     ]
   },
@@ -10254,14 +10254,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 4300.0,
-        "high": 4360.0,
-        "low": 4220.0,
-        "close": 4220.0,
-        "volume": 14740000
-      },
       {
         "date": "2026-10-01",
         "open": 4220.0,
@@ -10728,11 +10720,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 3560.0,
+        "high": 3710.0,
+        "low": 3560.0,
+        "close": 3610.0,
+        "volume": 8104200
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 8104200
+        "volume": 4610200
       }
     ]
   },
@@ -10742,14 +10742,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1435.0,
-        "high": 1445.0,
-        "low": 1395.0,
-        "close": 1395.0,
-        "volume": 40037100
-      },
       {
         "date": "2026-10-01",
         "open": 1395.0,
@@ -11216,11 +11208,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1560.0,
+        "high": 1595.0,
+        "low": 1550.0,
+        "close": 1590.0,
+        "volume": 20413500
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 20413500
+        "volume": 14781400
       }
     ]
   },
@@ -11230,14 +11230,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1435.0,
-        "high": 1480.0,
-        "low": 1430.0,
-        "close": 1450.0,
-        "volume": 13823700
-      },
       {
         "date": "2026-10-01",
         "open": 1450.0,
@@ -11704,11 +11696,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1195.0,
+        "high": 1200.0,
+        "low": 1165.0,
+        "close": 1175.0,
+        "volume": 22209500
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 22209500
+        "volume": 11730800
       }
     ]
   },
@@ -11718,14 +11718,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 865.0,
-        "high": 880.0,
-        "low": 850.0,
-        "close": 850.0,
-        "volume": 7232100
-      },
       {
         "date": "2026-10-01",
         "open": 850.0,
@@ -12192,11 +12184,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 610.0,
+        "high": 615.0,
+        "low": 595.0,
+        "close": 600.0,
+        "volume": 3734600
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 3734600
+        "volume": 3581200
       }
     ]
   },
@@ -12206,14 +12206,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 500.0,
-        "high": 505.0,
-        "low": 486.0,
-        "close": 486.0,
-        "volume": 85015700
-      },
       {
         "date": "2026-10-01",
         "open": 486.0,
@@ -12680,11 +12672,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 384.0,
+        "high": 388.0,
+        "low": 380.0,
+        "close": 384.0,
+        "volume": 33437200
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 33437200
+        "volume": 56261400
       }
     ]
   },
@@ -12694,14 +12694,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 847.08,
-        "high": 856.65,
-        "low": 832.72,
-        "close": 832.72,
-        "volume": 22124500
-      },
       {
         "date": "2026-10-01",
         "open": 832.72,
@@ -13168,11 +13160,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 670.0,
+        "high": 675.0,
+        "low": 655.0,
+        "close": 660.0,
+        "volume": 20451300
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 20451300
+        "volume": 34019400
       }
     ]
   },
@@ -13182,14 +13182,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 4500.0,
-        "high": 4620.0,
-        "low": 4480.0,
-        "close": 4510.0,
-        "volume": 53971300
-      },
       {
         "date": "2026-10-01",
         "open": 4510.0,
@@ -13656,11 +13648,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 3680.0,
+        "high": 3710.0,
+        "low": 3580.0,
+        "close": 3580.0,
+        "volume": 13705300
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 13705300
+        "volume": 10004800
       }
     ]
   },
@@ -13670,14 +13670,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 895.0,
-        "high": 910.0,
-        "low": 845.0,
-        "close": 845.0,
-        "volume": 340672300
-      },
       {
         "date": "2026-10-01",
         "open": 840.0,
@@ -14144,11 +14136,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 336.0,
+        "high": 360.0,
+        "low": 330.0,
+        "close": 358.0,
+        "volume": 200671000
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 200671000
+        "volume": 274810600
       }
     ]
   },
@@ -14158,14 +14158,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 232.0,
-        "high": 232.0,
-        "low": 216.0,
-        "close": 216.0,
-        "volume": 7327000
-      },
       {
         "date": "2026-10-01",
         "open": 218.0,
@@ -14632,11 +14624,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 172.0,
+        "high": 180.0,
+        "low": 166.0,
+        "close": 173.0,
+        "volume": 61404300
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 61404300
+        "volume": 65445800
       }
     ]
   },
@@ -14646,14 +14646,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 2640.0,
-        "high": 2760.0,
-        "low": 2590.0,
-        "close": 2620.0,
-        "volume": 17183100
-      },
       {
         "date": "2026-10-01",
         "open": 2640.0,
@@ -15120,11 +15112,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1425.0,
+        "high": 1475.0,
+        "low": 1420.0,
+        "close": 1450.0,
+        "volume": 12893400
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 12893400
+        "volume": 16883400
       }
     ]
   },
@@ -15134,14 +15134,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 680.0,
-        "high": 685.0,
-        "low": 640.0,
-        "close": 645.0,
-        "volume": 33687400
-      },
       {
         "date": "2026-10-01",
         "open": 650.0,
@@ -15608,11 +15600,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 595.0,
+        "high": 605.0,
+        "low": 580.0,
+        "close": 590.0,
+        "volume": 4896900
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 4896900
+        "volume": 3901000
       }
     ]
   },
@@ -15622,14 +15622,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 989.49,
-        "high": 996.88,
-        "low": 967.34,
-        "close": 996.88,
-        "volume": 56620574
-      },
       {
         "date": "2026-10-01",
         "open": 985.8,
@@ -16096,11 +16088,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 590.0,
+        "high": 605.0,
+        "low": 575.0,
+        "close": 595.0,
+        "volume": 61417600
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 61417600
+        "volume": 62545200
       }
     ]
   },
@@ -16110,14 +16110,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 179.0,
-        "high": 183.0,
-        "low": 175.0,
-        "close": 175.0,
-        "volume": 1715104600
-      },
       {
         "date": "2026-10-01",
         "open": 175.0,
@@ -16584,11 +16576,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 130.0,
+        "high": 132.0,
+        "low": 126.0,
+        "close": 129.0,
+        "volume": 898709400
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 898709400
+        "volume": 805251600
       }
     ]
   },
@@ -16598,14 +16598,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 346.0,
-        "high": 354.0,
-        "low": 342.0,
-        "close": 342.0,
-        "volume": 397325600
-      },
       {
         "date": "2026-10-01",
         "open": 342.0,
@@ -17072,11 +17064,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 240.0,
+        "high": 244.0,
+        "low": 228.0,
+        "close": 236.0,
+        "volume": 305674100
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 305674100
+        "volume": 288452700
       }
     ]
   },
@@ -17086,14 +17086,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 595.0,
-        "high": 620.0,
-        "low": 590.0,
-        "close": 590.0,
-        "volume": 244866300
-      },
       {
         "date": "2026-10-01",
         "open": 585.0,
@@ -17560,11 +17552,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 236.0,
+        "high": 240.0,
+        "low": 224.0,
+        "close": 236.0,
+        "volume": 634854600
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 634854600
+        "volume": 614729900
       }
     ]
   },
@@ -17574,14 +17574,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 120.0,
-        "high": 121.0,
-        "low": 115.0,
-        "close": 117.0,
-        "volume": 22267300
-      },
       {
         "date": "2026-10-01",
         "open": 117.0,
@@ -18048,11 +18040,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 74.0,
+        "high": 75.0,
+        "low": 71.0,
+        "close": 73.0,
+        "volume": 9438600
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 9438600
+        "volume": 7996700
       }
     ]
   },
@@ -18062,14 +18062,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 73.0,
-        "high": 79.0,
-        "low": 73.0,
-        "close": 73.0,
-        "volume": 1122042700
-      },
       {
         "date": "2026-10-01",
         "open": 74.0,
@@ -18536,11 +18528,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 41.0,
+        "high": 41.0,
+        "low": 39.0,
+        "close": 40.0,
+        "volume": 151442700
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 151442700
+        "volume": 95079800
       }
     ]
   },
@@ -18550,14 +18550,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 4660.0,
-        "high": 4780.0,
-        "low": 4630.0,
-        "close": 4650.0,
-        "volume": 39829500
-      },
       {
         "date": "2026-10-01",
         "open": 4650.0,
@@ -19024,11 +19016,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 2870.0,
+        "high": 2890.0,
+        "low": 2770.0,
+        "close": 2800.0,
+        "volume": 22836100
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 22836100
+        "volume": 20219300
       }
     ]
   },
@@ -19038,14 +19038,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 540.0,
-        "high": 550.0,
-        "low": 530.0,
-        "close": 540.0,
-        "volume": 57609400
-      },
       {
         "date": "2026-10-01",
         "open": 535.0,
@@ -19512,11 +19504,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 364.0,
+        "high": 372.0,
+        "low": 360.0,
+        "close": 364.0,
+        "volume": 70852600
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 70852600
+        "volume": 64663800
       }
     ]
   },
@@ -19526,14 +19526,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1515.0,
-        "high": 1525.0,
-        "low": 1420.0,
-        "close": 1420.0,
-        "volume": 52808500
-      },
       {
         "date": "2026-10-01",
         "open": 1415.0,
@@ -20000,11 +19992,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1100.0,
+        "high": 1105.0,
+        "low": 1060.0,
+        "close": 1065.0,
+        "volume": 27567000
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 27567000
+        "volume": 18449500
       }
     ]
   },
@@ -20014,14 +20014,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1100.0,
-        "high": 1105.0,
-        "low": 1070.0,
-        "close": 1070.0,
-        "volume": 12682000
-      },
       {
         "date": "2026-10-01",
         "open": 1070.0,
@@ -20488,11 +20480,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 935.0,
+        "high": 935.0,
+        "low": 915.0,
+        "close": 915.0,
+        "volume": 2422200
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 2422200
+        "volume": 7279500
       }
     ]
   },
@@ -20502,14 +20502,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 4310.0,
-        "high": 4470.0,
-        "low": 4300.0,
-        "close": 4450.0,
-        "volume": 2466600
-      },
       {
         "date": "2026-10-01",
         "open": 4450.0,
@@ -20976,11 +20968,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 4690.0,
+        "high": 4690.0,
+        "low": 4520.0,
+        "close": 4590.0,
+        "volume": 2020200
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 2020200
+        "volume": 1143900
       }
     ]
   },
@@ -20990,14 +20990,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1668.8,
-        "high": 1678.48,
-        "low": 1663.97,
-        "close": 1663.97,
-        "volume": 2592400
-      },
       {
         "date": "2026-10-01",
         "open": 1663.97,
@@ -21464,11 +21456,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1440.0,
+        "high": 1450.0,
+        "low": 1435.0,
+        "close": 1445.0,
+        "volume": 1954900
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 1954900
+        "volume": 3650400
       }
     ]
   },
@@ -21478,14 +21478,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1250.0,
-        "high": 1265.0,
-        "low": 1245.0,
-        "close": 1250.0,
-        "volume": 4806300
-      },
       {
         "date": "2026-10-01",
         "open": 1250.0,
@@ -21952,11 +21944,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1160.0,
+        "high": 1180.0,
+        "low": 1150.0,
+        "close": 1170.0,
+        "volume": 4696300
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 4696300
+        "volume": 2878000
       }
     ]
   },
@@ -21966,14 +21966,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 845.0,
-        "high": 845.0,
-        "low": 825.0,
-        "close": 845.0,
-        "volume": 3399800
-      },
       {
         "date": "2026-10-01",
         "open": 840.0,
@@ -22440,11 +22432,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 725.0,
+        "high": 725.0,
+        "low": 700.0,
+        "close": 725.0,
+        "volume": 1777200
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 1777200
+        "volume": 3865300
       }
     ]
   },
@@ -22454,14 +22454,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 810.0,
-        "high": 830.0,
-        "low": 790.0,
-        "close": 795.0,
-        "volume": 10573100
-      },
       {
         "date": "2026-10-01",
         "open": 795.0,
@@ -22928,11 +22920,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 515.0,
+        "high": 535.0,
+        "low": 510.0,
+        "close": 530.0,
+        "volume": 9441900
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 9441900
+        "volume": 5974800
       }
     ]
   },
@@ -22942,14 +22942,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 198.0,
-        "high": 204.0,
-        "low": 196.0,
-        "close": 196.0,
-        "volume": 37268500
-      },
       {
         "date": "2026-10-01",
         "open": 196.0,
@@ -23416,11 +23408,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 148.0,
+        "high": 150.0,
+        "low": 146.0,
+        "close": 148.0,
+        "volume": 10063700
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 10063700
+        "volume": 13795200
       }
     ]
   },
@@ -23430,14 +23430,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 234.0,
-        "high": 248.0,
-        "low": 232.0,
-        "close": 236.0,
-        "volume": 1600700
-      },
       {
         "date": "2026-10-01",
         "open": 238.0,
@@ -23904,11 +23896,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 188.0,
+        "high": 192.0,
+        "low": 188.0,
+        "close": 189.0,
+        "volume": 243300
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 243300
+        "volume": 989800
       }
     ]
   },
@@ -23918,14 +23918,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 133.0,
-        "high": 138.0,
-        "low": 133.0,
-        "close": 134.0,
-        "volume": 3492700
-      },
       {
         "date": "2026-10-01",
         "open": 135.0,
@@ -24392,11 +24384,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 105.0,
+        "high": 105.0,
+        "low": 102.0,
+        "close": 104.0,
+        "volume": 919800
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 919800
+        "volume": 1596100
       }
     ]
   },
@@ -24406,14 +24406,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 940.0,
-        "high": 940.0,
-        "low": 910.0,
-        "close": 930.0,
-        "volume": 38300
-      },
       {
         "date": "2026-10-01",
         "open": 930.0,
@@ -24880,11 +24872,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 660.0,
+        "high": 700.0,
+        "low": 660.0,
+        "close": 695.0,
+        "volume": 8100
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 8100
+        "volume": 2600
       }
     ]
   },
@@ -24894,14 +24894,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 200.0,
-        "high": 202.0,
-        "low": 198.0,
-        "close": 200.0,
-        "volume": 2769400
-      },
       {
         "date": "2026-10-01",
         "open": 200.0,
@@ -25368,11 +25360,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 157.0,
+        "high": 159.0,
+        "low": 157.0,
+        "close": 159.0,
+        "volume": 102200
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 102200
+        "volume": 26300
       }
     ]
   },
@@ -25382,14 +25382,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 2380.0,
-        "high": 2420.0,
-        "low": 2360.0,
-        "close": 2410.0,
-        "volume": 13174500
-      },
       {
         "date": "2026-10-01",
         "open": 2420.0,
@@ -25856,11 +25848,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1815.0,
+        "high": 1835.0,
+        "low": 1795.0,
+        "close": 1805.0,
+        "volume": 3433300
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 3433300
+        "volume": 3723200
       }
     ]
   },
@@ -25870,14 +25870,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 2290.0,
-        "high": 2340.0,
-        "low": 2260.0,
-        "close": 2260.0,
-        "volume": 29066200
-      },
       {
         "date": "2026-10-01",
         "open": 2200.0,
@@ -26344,11 +26336,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1340.0,
+        "high": 1355.0,
+        "low": 1320.0,
+        "close": 1330.0,
+        "volume": 14428300
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 14428300
+        "volume": 22355500
       }
     ]
   },
@@ -26358,14 +26358,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 394.0,
-        "high": 408.0,
-        "low": 394.0,
-        "close": 400.0,
-        "volume": 65590200
-      },
       {
         "date": "2026-10-01",
         "open": 404.0,
@@ -26832,11 +26824,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 354.0,
+        "high": 360.0,
+        "low": 350.0,
+        "close": 358.0,
+        "volume": 23985800
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 23985800
+        "volume": 37235100
       }
     ]
   },
@@ -26846,14 +26846,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1430.0,
-        "high": 1475.0,
-        "low": 1425.0,
-        "close": 1475.0,
-        "volume": 182500
-      },
       {
         "date": "2026-10-01",
         "open": 1475.0,
@@ -27320,11 +27312,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1285.0,
+        "high": 1335.0,
+        "low": 1260.0,
+        "close": 1335.0,
+        "volume": 504800
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 504800
+        "volume": 397200
       }
     ]
   },
@@ -27334,14 +27334,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 456.0,
-        "high": 462.0,
-        "low": 450.0,
-        "close": 450.0,
-        "volume": 9022000
-      },
       {
         "date": "2026-10-01",
         "open": 450.0,
@@ -27808,11 +27800,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 216.0,
+        "high": 220.0,
+        "low": 210.0,
+        "close": 214.0,
+        "volume": 65836900
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 65836900
+        "volume": 79104500
       }
     ]
   },
@@ -27822,14 +27822,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 402.0,
-        "high": 410.0,
-        "low": 388.0,
-        "close": 388.0,
-        "volume": 56107400
-      },
       {
         "date": "2026-10-01",
         "open": 390.0,
@@ -28296,11 +28288,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 246.0,
+        "high": 246.0,
+        "low": 234.0,
+        "close": 236.0,
+        "volume": 24259300
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 24259300
+        "volume": 19754400
       }
     ]
   },
@@ -28310,14 +28310,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 161.29,
-        "high": 166.95,
-        "low": 159.41,
-        "close": 161.29,
-        "volume": 48481800
-      },
       {
         "date": "2026-10-01",
         "open": 163.18,
@@ -28784,11 +28776,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 127.0,
+        "high": 127.0,
+        "low": 125.0,
+        "close": 127.0,
+        "volume": 11621000
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 11621000
+        "volume": 20093700
       }
     ]
   },
@@ -28798,14 +28798,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 105.0,
-        "high": 108.0,
-        "low": 104.0,
-        "close": 105.0,
-        "volume": 59771900
-      },
       {
         "date": "2026-10-01",
         "open": 106.0,
@@ -29272,11 +29264,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 98.0,
+        "high": 99.0,
+        "low": 94.0,
+        "close": 94.0,
+        "volume": 58291200
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 58291200
+        "volume": 39460600
       }
     ]
   },
@@ -29286,14 +29286,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1700.0,
-        "high": 1730.0,
-        "low": 1665.0,
-        "close": 1670.0,
-        "volume": 9361400
-      },
       {
         "date": "2026-10-01",
         "open": 1650.0,
@@ -29760,11 +29752,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 760.0,
+        "high": 765.0,
+        "low": 725.0,
+        "close": 745.0,
+        "volume": 20852700
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 20852700
+        "volume": 21571200
       }
     ]
   },
@@ -29774,14 +29774,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 91.0,
-        "high": 95.0,
-        "low": 91.0,
-        "close": 92.0,
-        "volume": 3886300
-      },
       {
         "date": "2026-10-01",
         "open": 93.0,
@@ -30248,11 +30240,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 68.0,
+        "high": 69.0,
+        "low": 66.0,
+        "close": 67.0,
+        "volume": 1436300
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 1436300
+        "volume": 2741600
       }
     ]
   },
@@ -30262,14 +30262,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1005.0,
-        "high": 1015.0,
-        "low": 975.0,
-        "close": 980.0,
-        "volume": 917800
-      },
       {
         "date": "2026-10-01",
         "open": 1005.0,
@@ -30736,11 +30728,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 282.0,
+        "high": 284.0,
+        "low": 264.0,
+        "close": 268.0,
+        "volume": 826100
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 826100
+        "volume": 805800
       }
     ]
   },
@@ -30750,14 +30750,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 498.0,
-        "high": 505.0,
-        "low": 496.0,
-        "close": 496.0,
-        "volume": 1412100
-      },
       {
         "date": "2026-10-01",
         "open": 496.0,
@@ -31224,11 +31216,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 402.0,
+        "high": 402.0,
+        "low": 398.0,
+        "close": 400.0,
+        "volume": 92200
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 92200
+        "volume": 160600
       }
     ]
   },
@@ -31238,14 +31238,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1390.0,
-        "high": 1415.0,
-        "low": 1380.0,
-        "close": 1390.0,
-        "volume": 13765800
-      },
       {
         "date": "2026-10-01",
         "open": 1390.0,
@@ -31712,11 +31704,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1455.0,
+        "high": 1495.0,
+        "low": 1445.0,
+        "close": 1495.0,
+        "volume": 2298200
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 2298200
+        "volume": 1288800
       }
     ]
   },
@@ -31726,14 +31726,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 4330.0,
-        "high": 4410.0,
-        "low": 4330.0,
-        "close": 4350.0,
-        "volume": 4827700
-      },
       {
         "date": "2026-10-01",
         "open": 4350.0,
@@ -32200,11 +32192,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 4120.0,
+        "high": 4200.0,
+        "low": 4060.0,
+        "close": 4200.0,
+        "volume": 1572000
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 1572000
+        "volume": 1517700
       }
     ]
   },
@@ -32214,14 +32214,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 340.0,
-        "high": 340.0,
-        "low": 334.0,
-        "close": 334.0,
-        "volume": 23116900
-      },
       {
         "date": "2026-10-01",
         "open": 332.0,
@@ -32688,11 +32680,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 380.0,
+        "high": 382.0,
+        "low": 374.0,
+        "close": 378.0,
+        "volume": 30847400
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 30847400
+        "volume": 33710700
       }
     ]
   },
@@ -32702,14 +32702,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1550.0,
-        "high": 1550.0,
-        "low": 1505.0,
-        "close": 1550.0,
-        "volume": 12581800
-      },
       {
         "date": "2026-10-01",
         "open": 1550.0,
@@ -33176,11 +33168,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 900.0,
+        "high": 925.0,
+        "low": 895.0,
+        "close": 900.0,
+        "volume": 9472100
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 9472100
+        "volume": 8394800
       }
     ]
   },
@@ -33190,14 +33190,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 650.0,
-        "high": 660.0,
-        "low": 625.0,
-        "close": 625.0,
-        "volume": 20650300
-      },
       {
         "date": "2026-10-01",
         "open": 610.0,
@@ -33664,11 +33656,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 580.0,
+        "high": 590.0,
+        "low": 570.0,
+        "close": 575.0,
+        "volume": 4611200
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 4611200
+        "volume": 3193500
       }
     ]
   },
@@ -33678,14 +33678,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 382.0,
-        "high": 382.0,
-        "low": 376.0,
-        "close": 376.0,
-        "volume": 1372300
-      },
       {
         "date": "2026-10-01",
         "open": 376.0,
@@ -34152,11 +34144,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 368.0,
+        "high": 370.0,
+        "low": 366.0,
+        "close": 366.0,
+        "volume": 1540000
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 1540000
+        "volume": 874100
       }
     ]
   },
@@ -34166,14 +34166,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1575.0,
-        "high": 1585.0,
-        "low": 1570.0,
-        "close": 1575.0,
-        "volume": 1031000
-      },
       {
         "date": "2026-10-01",
         "open": 1575.0,
@@ -34640,11 +34632,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1625.0,
+        "high": 1635.0,
+        "low": 1615.0,
+        "close": 1630.0,
+        "volume": 633400
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 633400
+        "volume": 1025800
       }
     ]
   },
@@ -34654,14 +34654,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 600.0,
-        "high": 605.0,
-        "low": 590.0,
-        "close": 595.0,
-        "volume": 67880100
-      },
       {
         "date": "2026-10-01",
         "open": 590.0,
@@ -35128,11 +35120,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 470.0,
+        "high": 470.0,
+        "low": 460.0,
+        "close": 466.0,
+        "volume": 15270000
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 15270000
+        "volume": 11102100
       }
     ]
   },
@@ -35142,14 +35142,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1670.0,
-        "high": 1750.0,
-        "low": 1670.0,
-        "close": 1700.0,
-        "volume": 772500
-      },
       {
         "date": "2026-10-01",
         "open": 1730.0,
@@ -35616,11 +35608,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1375.0,
+        "high": 1390.0,
+        "low": 1365.0,
+        "close": 1375.0,
+        "volume": 553200
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 553200
+        "volume": 1414700
       }
     ]
   },
@@ -35630,14 +35630,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 620.0,
-        "high": 630.0,
-        "low": 600.0,
-        "close": 600.0,
-        "volume": 7423900
-      },
       {
         "date": "2026-10-01",
         "open": 600.0,
@@ -36104,11 +36096,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 462.0,
+        "high": 466.0,
+        "low": 454.0,
+        "close": 458.0,
+        "volume": 2018300
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 2018300
+        "volume": 1379100
       }
     ]
   },
@@ -36118,14 +36118,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 2020.0,
-        "high": 2060.0,
-        "low": 2020.0,
-        "close": 2050.0,
-        "volume": 2864700
-      },
       {
         "date": "2026-10-01",
         "open": 2060.0,
@@ -36592,11 +36584,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1435.0,
+        "high": 1445.0,
+        "low": 1340.0,
+        "close": 1390.0,
+        "volume": 901800
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 901800
+        "volume": 213800
       }
     ]
   },
@@ -36606,14 +36606,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 337.39,
-        "high": 341.27,
-        "low": 337.39,
-        "close": 337.39,
-        "volume": 9611200
-      },
       {
         "date": "2026-10-01",
         "open": 337.39,
@@ -37080,11 +37072,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 332.0,
+        "high": 336.0,
+        "low": 330.0,
+        "close": 332.0,
+        "volume": 4726400
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 4726400
+        "volume": 21322000
       }
     ]
   },
@@ -37094,14 +37094,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 2586.91,
-        "high": 2586.91,
-        "low": 2528.78,
-        "close": 2528.78,
-        "volume": 292500
-      },
       {
         "date": "2026-10-01",
         "open": 2548.15,
@@ -37568,11 +37560,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 2240.0,
+        "high": 2270.0,
+        "low": 2230.0,
+        "close": 2240.0,
+        "volume": 152500
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 152500
+        "volume": 291200
       }
     ]
   },
@@ -37582,14 +37582,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 418.0,
-        "high": 426.0,
-        "low": 410.0,
-        "close": 410.0,
-        "volume": 510200
-      },
       {
         "date": "2026-10-01",
         "open": 414.0,
@@ -38056,11 +38048,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 338.0,
+        "high": 338.0,
+        "low": 332.0,
+        "close": 332.0,
+        "volume": 42300
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 42300
+        "volume": 118400
       }
     ]
   },
@@ -38070,14 +38070,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 410.0,
-        "high": 416.0,
-        "low": 410.0,
-        "close": 410.0,
-        "volume": 7669200
-      },
       {
         "date": "2026-10-01",
         "open": 410.0,
@@ -38544,11 +38536,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 312.0,
+        "high": 314.0,
+        "low": 300.0,
+        "close": 306.0,
+        "volume": 4657500
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 4657500
+        "volume": 17537800
       }
     ]
   },
@@ -38558,14 +38558,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1924.72,
-        "high": 1962.83,
-        "low": 1924.72,
-        "close": 1953.3,
-        "volume": 25837600
-      },
       {
         "date": "2026-10-01",
         "open": 1953.3,
@@ -39032,11 +39024,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1975.0,
+        "high": 1985.0,
+        "low": 1970.0,
+        "close": 1970.0,
+        "volume": 2318000
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 2318000
+        "volume": 719200
       }
     ]
   },
@@ -39046,14 +39046,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 550.0,
-        "high": 560.0,
-        "low": 540.0,
-        "close": 550.0,
-        "volume": 24488300
-      },
       {
         "date": "2026-10-01",
         "open": 550.0,
@@ -39520,11 +39512,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 382.0,
+        "high": 386.0,
+        "low": 376.0,
+        "close": 376.0,
+        "volume": 5958700
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 5958700
+        "volume": 3834900
       }
     ]
   },
@@ -39534,14 +39534,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 550.0,
-        "high": 550.0,
-        "low": 530.0,
-        "close": 530.0,
-        "volume": 16795700
-      },
       {
         "date": "2026-10-01",
         "open": 535.0,
@@ -40008,11 +40000,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 446.0,
+        "high": 448.0,
+        "low": 438.0,
+        "close": 438.0,
+        "volume": 11152500
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 11152500
+        "volume": 7344900
       }
     ]
   },
@@ -40022,14 +40022,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 260.0,
-        "high": 262.0,
-        "low": 256.0,
-        "close": 258.0,
-        "volume": 28130500
-      },
       {
         "date": "2026-10-01",
         "open": 258.0,
@@ -40496,11 +40488,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 314.0,
+        "high": 318.0,
+        "low": 308.0,
+        "close": 314.0,
+        "volume": 24569700
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 24569700
+        "volume": 49869300
       }
     ]
   },
@@ -40510,14 +40510,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 246.0,
-        "high": 250.0,
-        "low": 242.0,
-        "close": 244.0,
-        "volume": 20876700
-      },
       {
         "date": "2026-10-01",
         "open": 244.0,
@@ -40984,11 +40976,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 252.0,
+        "high": 254.0,
+        "low": 250.0,
+        "close": 250.0,
+        "volume": 4823400
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 4823400
+        "volume": 26379200
       }
     ]
   },
@@ -40998,14 +40998,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 118.0,
-        "high": 121.0,
-        "low": 117.0,
-        "close": 120.0,
-        "volume": 7933400
-      },
       {
         "date": "2026-10-01",
         "open": 120.0,
@@ -41472,11 +41464,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 90.0,
+        "high": 91.0,
+        "low": 89.0,
+        "close": 91.0,
+        "volume": 3253000
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 3253000
+        "volume": 2849100
       }
     ]
   },
@@ -41486,14 +41486,6 @@ const EMITEN_DATA = [
     "price": 133.0,
     "change": 0.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 133.0,
-        "high": 133.0,
-        "low": 133.0,
-        "close": 133.0,
-        "volume": 0
-      },
       {
         "date": "2026-10-01",
         "open": 133.0,
@@ -41957,6 +41949,14 @@ const EMITEN_DATA = [
         "low": 133.0,
         "close": 133.0,
         "volume": 0
+      },
+      {
+        "date": "2026-12-22",
+        "open": 133.0,
+        "high": 133.0,
+        "low": 133.0,
+        "close": 133.0,
+        "volume": 0
       }
     ]
   },
@@ -41966,14 +41966,6 @@ const EMITEN_DATA = [
     "price": 161.0,
     "change": 0.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 175.0,
-        "high": 178.0,
-        "low": 169.0,
-        "close": 169.0,
-        "volume": 11277600
-      },
       {
         "date": "2026-10-01",
         "open": 170.0,
@@ -42437,6 +42429,14 @@ const EMITEN_DATA = [
         "low": 161.0,
         "close": 161.0,
         "volume": 0
+      },
+      {
+        "date": "2026-12-22",
+        "open": 161.0,
+        "high": 161.0,
+        "low": 161.0,
+        "close": 161.0,
+        "volume": 0
       }
     ]
   },
@@ -42446,14 +42446,6 @@ const EMITEN_DATA = [
     "price": 204.0,
     "change": 0.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 204.0,
-        "high": 204.0,
-        "low": 204.0,
-        "close": 204.0,
-        "volume": 0
-      },
       {
         "date": "2026-10-01",
         "open": 204.0,
@@ -42917,6 +42909,14 @@ const EMITEN_DATA = [
         "low": 204.0,
         "close": 204.0,
         "volume": 0
+      },
+      {
+        "date": "2026-12-22",
+        "open": 204.0,
+        "high": 204.0,
+        "low": 204.0,
+        "close": 204.0,
+        "volume": 0
       }
     ]
   },
@@ -42926,14 +42926,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1495.36,
-        "high": 1514.78,
-        "low": 1461.38,
-        "close": 1461.38,
-        "volume": 1049200
-      },
       {
         "date": "2026-10-01",
         "open": 1456.52,
@@ -43400,11 +43392,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1100.0,
+        "high": 1100.0,
+        "low": 1080.0,
+        "close": 1080.0,
+        "volume": 1113800
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 1113800
+        "volume": 304300
       }
     ]
   },
@@ -43414,14 +43414,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 112.0,
-        "high": 112.0,
-        "low": 109.0,
-        "close": 109.0,
-        "volume": 10995800
-      },
       {
         "date": "2026-10-01",
         "open": 110.0,
@@ -43888,11 +43880,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 103.0,
+        "high": 110.0,
+        "low": 100.0,
+        "close": 103.0,
+        "volume": 6153800
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 6153800
+        "volume": 2681400
       }
     ]
   },
@@ -43902,14 +43902,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 51.0,
-        "high": 53.0,
-        "low": 48.0,
-        "close": 50.0,
-        "volume": 205074300
-      },
       {
         "date": "2026-10-01",
         "open": 49.0,
@@ -44376,11 +44368,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 25.0,
+        "high": 25.0,
+        "low": 24.0,
+        "close": 24.0,
+        "volume": 39217600
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 39217600
+        "volume": 37119500
       }
     ]
   },
@@ -44390,14 +44390,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1545.0,
-        "high": 1550.0,
-        "low": 1450.0,
-        "close": 1450.0,
-        "volume": 26117900
-      },
       {
         "date": "2026-10-01",
         "open": 1450.0,
@@ -44864,11 +44856,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1405.0,
+        "high": 1405.0,
+        "low": 1365.0,
+        "close": 1390.0,
+        "volume": 5885800
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 5885800
+        "volume": 4846200
       }
     ]
   },
@@ -44878,14 +44878,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 5000.0,
-        "high": 5000.0,
-        "low": 4830.0,
-        "close": 4860.0,
-        "volume": 1657400
-      },
       {
         "date": "2026-10-01",
         "open": 4850.0,
@@ -45352,11 +45344,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 6025.0,
+        "high": 6025.0,
+        "low": 5950.0,
+        "close": 5975.0,
+        "volume": 231500
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 231500
+        "volume": 779700
       }
     ]
   },
@@ -45366,14 +45366,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 24738.89,
-        "high": 26579.59,
-        "low": 24714.35,
-        "close": 26579.59,
-        "volume": 8222500
-      },
       {
         "date": "2026-10-01",
         "open": 26505.96,
@@ -45840,11 +45832,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 25350.0,
+        "high": 25450.0,
+        "low": 24850.0,
+        "close": 25025.0,
+        "volume": 1537700
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 1537700
+        "volume": 1125300
       }
     ]
   },
@@ -45854,14 +45854,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 3239.61,
-        "high": 3347.27,
-        "low": 3239.61,
-        "close": 3268.97,
-        "volume": 2588600
-      },
       {
         "date": "2026-10-01",
         "open": 3239.61,
@@ -46328,11 +46320,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 2810.0,
+        "high": 2810.0,
+        "low": 2780.0,
+        "close": 2790.0,
+        "volume": 389900
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 389900
+        "volume": 335700
       }
     ]
   },
@@ -46342,14 +46342,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1235.0,
-        "high": 1260.0,
-        "low": 1230.0,
-        "close": 1235.0,
-        "volume": 2528100
-      },
       {
         "date": "2026-10-01",
         "open": 1240.0,
@@ -46816,11 +46808,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1100.0,
+        "high": 1105.0,
+        "low": 1080.0,
+        "close": 1090.0,
+        "volume": 952700
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 952700
+        "volume": 884300
       }
     ]
   },
@@ -46830,14 +46830,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1629.18,
-        "high": 1648.63,
-        "low": 1629.18,
-        "close": 1638.91,
-        "volume": 1875500
-      },
       {
         "date": "2026-10-01",
         "open": 1638.91,
@@ -47304,11 +47296,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1675.0,
+        "high": 1680.0,
+        "low": 1665.0,
+        "close": 1680.0,
+        "volume": 685000
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 685000
+        "volume": 2160400
       }
     ]
   },
@@ -47318,14 +47318,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 630.0,
-        "high": 645.0,
-        "low": 630.0,
-        "close": 630.0,
-        "volume": 446700
-      },
       {
         "date": "2026-10-01",
         "open": 645.0,
@@ -47792,11 +47784,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 505.0,
+        "high": 510.0,
+        "low": 500.0,
+        "close": 505.0,
+        "volume": 160800
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 160800
+        "volume": 257100
       }
     ]
   },
@@ -47806,14 +47806,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1948.65,
-        "high": 2014.86,
-        "low": 1920.27,
-        "close": 1920.27,
-        "volume": 11800600
-      },
       {
         "date": "2026-10-01",
         "open": 1929.73,
@@ -48280,11 +48272,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1300.0,
+        "high": 1300.0,
+        "low": 1285.0,
+        "close": 1290.0,
+        "volume": 4574200
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 4574200
+        "volume": 13513200
       }
     ]
   },
@@ -48294,14 +48294,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1873.34,
-        "high": 1921.5,
-        "low": 1863.71,
-        "close": 1863.71,
-        "volume": 9949700
-      },
       {
         "date": "2026-10-01",
         "open": 1878.16,
@@ -48768,11 +48760,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1680.0,
+        "high": 1730.0,
+        "low": 1670.0,
+        "close": 1710.0,
+        "volume": 8753300
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 8753300
+        "volume": 5962700
       }
     ]
   },
@@ -48782,14 +48782,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1510.0,
-        "high": 1565.0,
-        "low": 1510.0,
-        "close": 1550.0,
-        "volume": 4063500
-      },
       {
         "date": "2026-10-01",
         "open": 1550.0,
@@ -49256,11 +49248,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1280.0,
+        "high": 1300.0,
+        "low": 1270.0,
+        "close": 1285.0,
+        "volume": 687800
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 687800
+        "volume": 1705300
       }
     ]
   },
@@ -49270,14 +49270,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 992.89,
-        "high": 1021.25,
-        "low": 983.43,
-        "close": 988.16,
-        "volume": 8144300
-      },
       {
         "date": "2026-10-01",
         "open": 992.89,
@@ -49744,11 +49736,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 940.0,
+        "high": 955.0,
+        "low": 935.0,
+        "close": 955.0,
+        "volume": 2868300
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 2868300
+        "volume": 2536200
       }
     ]
   },
@@ -49758,14 +49758,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 1515.0,
-        "high": 1535.0,
-        "low": 1460.0,
-        "close": 1460.0,
-        "volume": 11657300
-      },
       {
         "date": "2026-10-01",
         "open": 1460.0,
@@ -50232,11 +50224,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 1405.0,
+        "high": 1410.0,
+        "low": 1385.0,
+        "close": 1385.0,
+        "volume": 6124800
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 6124800
+        "volume": 6662200
       }
     ]
   },
@@ -50246,14 +50246,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 7584.29,
-        "high": 7827.37,
-        "low": 7584.29,
-        "close": 7778.75,
-        "volume": 2211800
-      },
       {
         "date": "2026-10-01",
         "open": 7803.06,
@@ -50720,11 +50712,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 9375.0,
+        "high": 9375.0,
+        "low": 9300.0,
+        "close": 9350.0,
+        "volume": 376000
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 376000
+        "volume": 407300
       }
     ]
   },
@@ -50734,14 +50734,6 @@ const EMITEN_DATA = [
     "price": 0.0,
     "change": -100.0,
     "history": [
-      {
-        "date": "2026-09-30",
-        "open": 572.33,
-        "high": 581.95,
-        "low": 553.1,
-        "close": 553.1,
-        "volume": 7552600
-      },
       {
         "date": "2026-10-01",
         "open": 562.71,
@@ -51208,11 +51200,19 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 462.0,
+        "high": 466.0,
+        "low": 460.0,
+        "close": 464.0,
+        "volume": 2014900
+      },
+      {
+        "date": "2026-12-23",
         "open": 0.0,
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 2014900
+        "volume": 1956900
       }
     ]
   }
