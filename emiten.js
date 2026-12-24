@@ -3,8 +3,8 @@ const EMITEN_DATA = [
   {
     "ticker": "BBCA",
     "category": "Bluechip",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 5950.0,
+    "change": -0.42,
     "history": [
       {
         "date": "2026-10-01",
@@ -480,10 +480,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 5950.0,
+        "high": 6050.0,
+        "low": 5950.0,
+        "close": 5950.0,
         "volume": 97035900
       }
     ]
@@ -491,8 +491,8 @@ const EMITEN_DATA = [
   {
     "ticker": "BBRI",
     "category": "Bluechip",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 2990.0,
+    "change": 0.67,
     "history": [
       {
         "date": "2026-10-01",
@@ -968,10 +968,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 2990.0,
+        "high": 3020.0,
+        "low": 2980.0,
+        "close": 2990.0,
         "volume": 143867200
       }
     ]
@@ -979,8 +979,8 @@ const EMITEN_DATA = [
   {
     "ticker": "BMRI",
     "category": "Bluechip",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 3950.0,
+    "change": -0.25,
     "history": [
       {
         "date": "2026-10-01",
@@ -1456,10 +1456,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 3950.0,
+        "high": 3990.0,
+        "low": 3940.0,
+        "close": 3950.0,
         "volume": 47109700
       }
     ]
@@ -1467,8 +1467,8 @@ const EMITEN_DATA = [
   {
     "ticker": "BBNI",
     "category": "Bluechip",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 3290.0,
+    "change": -0.3,
     "history": [
       {
         "date": "2026-10-01",
@@ -1944,10 +1944,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 3300.0,
+        "high": 3340.0,
+        "low": 3280.0,
+        "close": 3290.0,
         "volume": 26563500
       }
     ]
@@ -1955,8 +1955,8 @@ const EMITEN_DATA = [
   {
     "ticker": "TLKM",
     "category": "Bluechip",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 2180.0,
+    "change": 0.93,
     "history": [
       {
         "date": "2026-10-01",
@@ -2432,10 +2432,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 2170.0,
+        "high": 2200.0,
+        "low": 2160.0,
+        "close": 2180.0,
         "volume": 33528800
       }
     ]
@@ -2443,8 +2443,8 @@ const EMITEN_DATA = [
   {
     "ticker": "ASII",
     "category": "Bluechip",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 5650.0,
+    "change": 0.89,
     "history": [
       {
         "date": "2026-10-01",
@@ -2920,10 +2920,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 5600.0,
+        "high": 5750.0,
+        "low": 5575.0,
+        "close": 5650.0,
         "volume": 35389600
       }
     ]
@@ -2931,8 +2931,8 @@ const EMITEN_DATA = [
   {
     "ticker": "UNVR",
     "category": "Bluechip",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1380.0,
+    "change": -1.43,
     "history": [
       {
         "date": "2026-10-01",
@@ -3408,10 +3408,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1400.0,
+        "high": 1410.0,
+        "low": 1375.0,
+        "close": 1380.0,
         "volume": 16527000
       }
     ]
@@ -3419,8 +3419,8 @@ const EMITEN_DATA = [
   {
     "ticker": "ICBP",
     "category": "Bluechip",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 6925.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -3896,10 +3896,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 6975.0,
+        "high": 7050.0,
+        "low": 6900.0,
+        "close": 6925.0,
         "volume": 2445700
       }
     ]
@@ -3907,8 +3907,8 @@ const EMITEN_DATA = [
   {
     "ticker": "INDF",
     "category": "Bluechip",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 7250.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -4384,10 +4384,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 7250.0,
+        "high": 7400.0,
+        "low": 7225.0,
+        "close": 7250.0,
         "volume": 2814600
       }
     ]
@@ -4395,8 +4395,8 @@ const EMITEN_DATA = [
   {
     "ticker": "AMRT",
     "category": "Bluechip",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1085.0,
+    "change": 0.93,
     "history": [
       {
         "date": "2026-10-01",
@@ -4872,10 +4872,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1080.0,
+        "high": 1090.0,
+        "low": 1070.0,
+        "close": 1085.0,
         "volume": 24558000
       }
     ]
@@ -4883,8 +4883,8 @@ const EMITEN_DATA = [
   {
     "ticker": "TPIA",
     "category": "Bluechip",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1300.0,
+    "change": 0.39,
     "history": [
       {
         "date": "2026-10-01",
@@ -5360,10 +5360,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1300.0,
+        "high": 1315.0,
+        "low": 1260.0,
+        "close": 1300.0,
         "volume": 72945900
       }
     ]
@@ -5371,8 +5371,8 @@ const EMITEN_DATA = [
   {
     "ticker": "BREN",
     "category": "Bluechip",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 2740.0,
+    "change": -6.16,
     "history": [
       {
         "date": "2026-10-01",
@@ -5848,10 +5848,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 2890.0,
+        "high": 2900.0,
+        "low": 2720.0,
+        "close": 2740.0,
         "volume": 78421200
       }
     ]
@@ -5859,8 +5859,8 @@ const EMITEN_DATA = [
   {
     "ticker": "BYAN",
     "category": "Bluechip",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 8400.0,
+    "change": -0.3,
     "history": [
       {
         "date": "2026-10-01",
@@ -6336,10 +6336,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 8550.0,
+        "high": 8575.0,
+        "low": 8375.0,
+        "close": 8400.0,
         "volume": 246400
       }
     ]
@@ -6347,8 +6347,8 @@ const EMITEN_DATA = [
   {
     "ticker": "CPIN",
     "category": "Bluechip",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 2120.0,
+    "change": -0.93,
     "history": [
       {
         "date": "2026-10-01",
@@ -6824,10 +6824,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 2140.0,
+        "high": 2180.0,
+        "low": 2110.0,
+        "close": 2120.0,
         "volume": 6167800
       }
     ]
@@ -6835,8 +6835,8 @@ const EMITEN_DATA = [
   {
     "ticker": "GOTO",
     "category": "Bluechip",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 25.0,
+    "change": 4.17,
     "history": [
       {
         "date": "2026-10-01",
@@ -7312,10 +7312,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 24.0,
+        "high": 25.0,
+        "low": 24.0,
+        "close": 25.0,
         "volume": 2838261600
       }
     ]
@@ -7323,8 +7323,8 @@ const EMITEN_DATA = [
   {
     "ticker": "KLBF",
     "category": "Bluechip",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 775.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -7800,10 +7800,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 770.0,
+        "high": 785.0,
+        "low": 770.0,
+        "close": 775.0,
         "volume": 12111800
       }
     ]
@@ -7811,8 +7811,8 @@ const EMITEN_DATA = [
   {
     "ticker": "ADRO",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 2370.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -8288,10 +8288,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 2370.0,
+        "high": 2390.0,
+        "low": 2370.0,
+        "close": 2370.0,
         "volume": 22498700
       }
     ]
@@ -8299,8 +8299,8 @@ const EMITEN_DATA = [
   {
     "ticker": "PTBA",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 2890.0,
+    "change": 0.7,
     "history": [
       {
         "date": "2026-10-01",
@@ -8776,10 +8776,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 2880.0,
+        "high": 2930.0,
+        "low": 2880.0,
+        "close": 2890.0,
         "volume": 8102700
       }
     ]
@@ -8787,8 +8787,8 @@ const EMITEN_DATA = [
   {
     "ticker": "ITMG",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 24925.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -9264,10 +9264,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 25000.0,
+        "high": 25150.0,
+        "low": 24625.0,
+        "close": 24925.0,
         "volume": 2474900
       }
     ]
@@ -9275,8 +9275,8 @@ const EMITEN_DATA = [
   {
     "ticker": "MEDC",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1110.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -9752,10 +9752,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1120.0,
+        "high": 1135.0,
+        "low": 1105.0,
+        "close": 1110.0,
         "volume": 19713600
       }
     ]
@@ -9763,8 +9763,8 @@ const EMITEN_DATA = [
   {
     "ticker": "ANTM",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 2530.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -10240,10 +10240,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 2530.0,
+        "high": 2570.0,
+        "low": 2520.0,
+        "close": 2530.0,
         "volume": 21816400
       }
     ]
@@ -10251,8 +10251,8 @@ const EMITEN_DATA = [
   {
     "ticker": "INCO",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 3580.0,
+    "change": -0.83,
     "history": [
       {
         "date": "2026-10-01",
@@ -10728,10 +10728,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 3630.0,
+        "high": 3660.0,
+        "low": 3580.0,
+        "close": 3580.0,
         "volume": 4610200
       }
     ]
@@ -10739,8 +10739,8 @@ const EMITEN_DATA = [
   {
     "ticker": "PGAS",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1565.0,
+    "change": -1.57,
     "history": [
       {
         "date": "2026-10-01",
@@ -11216,10 +11216,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1590.0,
+        "high": 1600.0,
+        "low": 1565.0,
+        "close": 1565.0,
         "volume": 14781400
       }
     ]
@@ -11227,8 +11227,8 @@ const EMITEN_DATA = [
   {
     "ticker": "AKRA",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1200.0,
+    "change": 2.13,
     "history": [
       {
         "date": "2026-10-01",
@@ -11704,10 +11704,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1185.0,
+        "high": 1210.0,
+        "low": 1180.0,
+        "close": 1200.0,
         "volume": 11730800
       }
     ]
@@ -11715,8 +11715,8 @@ const EMITEN_DATA = [
   {
     "ticker": "HRUM",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 605.0,
+    "change": 0.83,
     "history": [
       {
         "date": "2026-10-01",
@@ -12192,10 +12192,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 605.0,
+        "high": 615.0,
+        "low": 605.0,
+        "close": 605.0,
         "volume": 3581200
       }
     ]
@@ -12203,8 +12203,8 @@ const EMITEN_DATA = [
   {
     "ticker": "MBMA",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 384.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -12680,10 +12680,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 384.0,
+        "high": 394.0,
+        "low": 384.0,
+        "close": 384.0,
         "volume": 56261400
       }
     ]
@@ -12691,8 +12691,8 @@ const EMITEN_DATA = [
   {
     "ticker": "NCKL",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 660.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -13168,10 +13168,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 665.0,
+        "high": 685.0,
+        "low": 655.0,
+        "close": 660.0,
         "volume": 34019400
       }
     ]
@@ -13179,8 +13179,8 @@ const EMITEN_DATA = [
   {
     "ticker": "AMMN",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 3560.0,
+    "change": -0.56,
     "history": [
       {
         "date": "2026-10-01",
@@ -13656,10 +13656,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 3620.0,
+        "high": 3650.0,
+        "low": 3560.0,
+        "close": 3560.0,
         "volume": 10004800
       }
     ]
@@ -13667,8 +13667,8 @@ const EMITEN_DATA = [
   {
     "ticker": "CUAN",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 338.0,
+    "change": -5.59,
     "history": [
       {
         "date": "2026-10-01",
@@ -14144,10 +14144,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 362.0,
+        "high": 370.0,
+        "low": 338.0,
+        "close": 338.0,
         "volume": 274810600
       }
     ]
@@ -14155,8 +14155,8 @@ const EMITEN_DATA = [
   {
     "ticker": "DOID",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 176.0,
+    "change": 1.73,
     "history": [
       {
         "date": "2026-10-01",
@@ -14632,10 +14632,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 176.0,
+        "high": 182.0,
+        "low": 174.0,
+        "close": 176.0,
         "volume": 65445800
       }
     ]
@@ -14643,8 +14643,8 @@ const EMITEN_DATA = [
   {
     "ticker": "INDY",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1430.0,
+    "change": -1.38,
     "history": [
       {
         "date": "2026-10-01",
@@ -15120,10 +15120,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1455.0,
+        "high": 1470.0,
+        "low": 1415.0,
+        "close": 1430.0,
         "volume": 16883400
       }
     ]
@@ -15131,8 +15131,8 @@ const EMITEN_DATA = [
   {
     "ticker": "ELSA",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 600.0,
+    "change": 1.69,
     "history": [
       {
         "date": "2026-10-01",
@@ -15608,10 +15608,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 595.0,
+        "high": 605.0,
+        "low": 590.0,
+        "close": 600.0,
         "volume": 3901000
       }
     ]
@@ -15619,8 +15619,8 @@ const EMITEN_DATA = [
   {
     "ticker": "ENRG",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 585.0,
+    "change": -1.68,
     "history": [
       {
         "date": "2026-10-01",
@@ -16096,10 +16096,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 600.0,
+        "high": 615.0,
+        "low": 580.0,
+        "close": 585.0,
         "volume": 62545200
       }
     ]
@@ -16107,8 +16107,8 @@ const EMITEN_DATA = [
   {
     "ticker": "BUMI",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 128.0,
+    "change": -0.78,
     "history": [
       {
         "date": "2026-10-01",
@@ -16584,10 +16584,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 130.0,
+        "high": 133.0,
+        "low": 127.0,
+        "close": 128.0,
         "volume": 805251600
       }
     ]
@@ -16595,8 +16595,8 @@ const EMITEN_DATA = [
   {
     "ticker": "DEWA",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 236.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -17072,10 +17072,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 240.0,
+        "high": 244.0,
+        "low": 234.0,
+        "close": 236.0,
         "volume": 288452700
       }
     ]
@@ -17083,8 +17083,8 @@ const EMITEN_DATA = [
   {
     "ticker": "BRMS",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 232.0,
+    "change": -1.69,
     "history": [
       {
         "date": "2026-10-01",
@@ -17560,10 +17560,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 240.0,
+        "high": 248.0,
+        "low": 232.0,
+        "close": 232.0,
         "volume": 614729900
       }
     ]
@@ -17571,8 +17571,8 @@ const EMITEN_DATA = [
   {
     "ticker": "HUMI",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 73.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -18048,10 +18048,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 73.0,
+        "high": 75.0,
+        "low": 72.0,
+        "close": 73.0,
         "volume": 7996700
       }
     ]
@@ -18059,8 +18059,8 @@ const EMITEN_DATA = [
   {
     "ticker": "BNBR",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 40.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -18536,10 +18536,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 40.0,
+        "high": 41.0,
+        "low": 39.0,
+        "close": 40.0,
         "volume": 95079800
       }
     ]
@@ -18547,8 +18547,8 @@ const EMITEN_DATA = [
   {
     "ticker": "TINS",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 2870.0,
+    "change": 2.5,
     "history": [
       {
         "date": "2026-10-01",
@@ -19024,10 +19024,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 2810.0,
+        "high": 2910.0,
+        "low": 2810.0,
+        "close": 2870.0,
         "volume": 20219300
       }
     ]
@@ -19035,8 +19035,8 @@ const EMITEN_DATA = [
   {
     "ticker": "PSAB",
     "category": "Energy/Mining",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 366.0,
+    "change": 0.55,
     "history": [
       {
         "date": "2026-10-01",
@@ -19512,10 +19512,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 364.0,
+        "high": 368.0,
+        "low": 360.0,
+        "close": 366.0,
         "volume": 64663800
       }
     ]
@@ -19523,8 +19523,8 @@ const EMITEN_DATA = [
   {
     "ticker": "BRIS",
     "category": "Financials",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1050.0,
+    "change": -1.41,
     "history": [
       {
         "date": "2026-10-01",
@@ -20000,10 +20000,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1065.0,
+        "high": 1075.0,
+        "low": 1050.0,
+        "close": 1050.0,
         "volume": 18449500
       }
     ]
@@ -20011,8 +20011,8 @@ const EMITEN_DATA = [
   {
     "ticker": "BBTN",
     "category": "Financials",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 905.0,
+    "change": -1.09,
     "history": [
       {
         "date": "2026-10-01",
@@ -20488,10 +20488,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 920.0,
+        "high": 930.0,
+        "low": 905.0,
+        "close": 905.0,
         "volume": 7279500
       }
     ]
@@ -20499,8 +20499,8 @@ const EMITEN_DATA = [
   {
     "ticker": "BDMN",
     "category": "Financials",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 4560.0,
+    "change": -0.65,
     "history": [
       {
         "date": "2026-10-01",
@@ -20976,10 +20976,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 4580.0,
+        "high": 4670.0,
+        "low": 4560.0,
+        "close": 4560.0,
         "volume": 1143900
       }
     ]
@@ -20987,8 +20987,8 @@ const EMITEN_DATA = [
   {
     "ticker": "BNGA",
     "category": "Financials",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1465.0,
+    "change": 1.38,
     "history": [
       {
         "date": "2026-10-01",
@@ -21464,10 +21464,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1450.0,
+        "high": 1465.0,
+        "low": 1440.0,
+        "close": 1465.0,
         "volume": 3650400
       }
     ]
@@ -21475,8 +21475,8 @@ const EMITEN_DATA = [
   {
     "ticker": "NISP",
     "category": "Financials",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1160.0,
+    "change": -0.85,
     "history": [
       {
         "date": "2026-10-01",
@@ -21952,10 +21952,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1170.0,
+        "high": 1175.0,
+        "low": 1160.0,
+        "close": 1160.0,
         "volume": 2878000
       }
     ]
@@ -21963,8 +21963,8 @@ const EMITEN_DATA = [
   {
     "ticker": "PNBN",
     "category": "Financials",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 720.0,
+    "change": -0.69,
     "history": [
       {
         "date": "2026-10-01",
@@ -22440,10 +22440,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 725.0,
+        "high": 725.0,
+        "low": 705.0,
+        "close": 720.0,
         "volume": 3865300
       }
     ]
@@ -22451,8 +22451,8 @@ const EMITEN_DATA = [
   {
     "ticker": "ARTO",
     "category": "Financials",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 520.0,
+    "change": -1.89,
     "history": [
       {
         "date": "2026-10-01",
@@ -22928,10 +22928,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 530.0,
+        "high": 545.0,
+        "low": 515.0,
+        "close": 520.0,
         "volume": 5974800
       }
     ]
@@ -22939,8 +22939,8 @@ const EMITEN_DATA = [
   {
     "ticker": "BBYB",
     "category": "Financials",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 147.0,
+    "change": -0.68,
     "history": [
       {
         "date": "2026-10-01",
@@ -23416,10 +23416,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 148.0,
+        "high": 153.0,
+        "low": 147.0,
+        "close": 147.0,
         "volume": 13795200
       }
     ]
@@ -23427,8 +23427,8 @@ const EMITEN_DATA = [
   {
     "ticker": "BANK",
     "category": "Financials",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 190.0,
+    "change": 0.53,
     "history": [
       {
         "date": "2026-10-01",
@@ -23904,10 +23904,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 189.0,
+        "high": 195.0,
+        "low": 189.0,
+        "close": 190.0,
         "volume": 989800
       }
     ]
@@ -23915,8 +23915,8 @@ const EMITEN_DATA = [
   {
     "ticker": "AGRO",
     "category": "Financials",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 104.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -24392,10 +24392,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 105.0,
+        "high": 105.0,
+        "low": 103.0,
+        "close": 104.0,
         "volume": 1596100
       }
     ]
@@ -24403,8 +24403,8 @@ const EMITEN_DATA = [
   {
     "ticker": "BSIM",
     "category": "Financials",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 675.0,
+    "change": -2.88,
     "history": [
       {
         "date": "2026-10-01",
@@ -24880,10 +24880,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 670.0,
+        "high": 700.0,
+        "low": 670.0,
+        "close": 675.0,
         "volume": 2600
       }
     ]
@@ -24891,8 +24891,8 @@ const EMITEN_DATA = [
   {
     "ticker": "MAYA",
     "category": "Financials",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 159.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -25368,10 +25368,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 159.0,
+        "high": 160.0,
+        "low": 157.0,
+        "close": 159.0,
         "volume": 26300
       }
     ]
@@ -25379,8 +25379,8 @@ const EMITEN_DATA = [
   {
     "ticker": "EXCL",
     "category": "Tech/Infra",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1815.0,
+    "change": 0.55,
     "history": [
       {
         "date": "2026-10-01",
@@ -25856,10 +25856,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1805.0,
+        "high": 1840.0,
+        "low": 1800.0,
+        "close": 1815.0,
         "volume": 3723200
       }
     ]
@@ -25867,8 +25867,8 @@ const EMITEN_DATA = [
   {
     "ticker": "ISAT",
     "category": "Tech/Infra",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1340.0,
+    "change": 0.75,
     "history": [
       {
         "date": "2026-10-01",
@@ -26344,10 +26344,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1340.0,
+        "high": 1350.0,
+        "low": 1315.0,
+        "close": 1340.0,
         "volume": 22355500
       }
     ]
@@ -26355,8 +26355,8 @@ const EMITEN_DATA = [
   {
     "ticker": "TOWR",
     "category": "Tech/Infra",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 362.0,
+    "change": 1.12,
     "history": [
       {
         "date": "2026-10-01",
@@ -26832,10 +26832,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 360.0,
+        "high": 368.0,
+        "low": 354.0,
+        "close": 362.0,
         "volume": 37235100
       }
     ]
@@ -26843,8 +26843,8 @@ const EMITEN_DATA = [
   {
     "ticker": "TBIG",
     "category": "Tech/Infra",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1340.0,
+    "change": 0.37,
     "history": [
       {
         "date": "2026-10-01",
@@ -27320,10 +27320,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1335.0,
+        "high": 1340.0,
+        "low": 1310.0,
+        "close": 1340.0,
         "volume": 397200
       }
     ]
@@ -27331,8 +27331,8 @@ const EMITEN_DATA = [
   {
     "ticker": "MTEL",
     "category": "Tech/Infra",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 214.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -27808,10 +27808,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 216.0,
+        "high": 220.0,
+        "low": 212.0,
+        "close": 214.0,
         "volume": 79104500
       }
     ]
@@ -27819,8 +27819,8 @@ const EMITEN_DATA = [
   {
     "ticker": "EMTK",
     "category": "Tech/Infra",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 234.0,
+    "change": -0.85,
     "history": [
       {
         "date": "2026-10-01",
@@ -28296,10 +28296,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 236.0,
+        "high": 242.0,
+        "low": 232.0,
+        "close": 234.0,
         "volume": 19754400
       }
     ]
@@ -28307,8 +28307,8 @@ const EMITEN_DATA = [
   {
     "ticker": "SCMA",
     "category": "Tech/Infra",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 126.0,
+    "change": -0.79,
     "history": [
       {
         "date": "2026-10-01",
@@ -28784,10 +28784,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 127.0,
+        "high": 131.0,
+        "low": 126.0,
+        "close": 126.0,
         "volume": 20093700
       }
     ]
@@ -28795,8 +28795,8 @@ const EMITEN_DATA = [
   {
     "ticker": "BUKA",
     "category": "Tech/Infra",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 94.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -29272,10 +29272,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 95.0,
+        "high": 96.0,
+        "low": 93.0,
+        "close": 94.0,
         "volume": 39460600
       }
     ]
@@ -29283,8 +29283,8 @@ const EMITEN_DATA = [
   {
     "ticker": "WIFI",
     "category": "Tech/Infra",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 725.0,
+    "change": -2.68,
     "history": [
       {
         "date": "2026-10-01",
@@ -29760,10 +29760,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 740.0,
+        "high": 760.0,
+        "low": 720.0,
+        "close": 725.0,
         "volume": 21571200
       }
     ]
@@ -29771,8 +29771,8 @@ const EMITEN_DATA = [
   {
     "ticker": "CENT",
     "category": "Tech/Infra",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 66.0,
+    "change": -1.49,
     "history": [
       {
         "date": "2026-10-01",
@@ -30248,10 +30248,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 66.0,
+        "high": 69.0,
+        "low": 65.0,
+        "close": 66.0,
         "volume": 2741600
       }
     ]
@@ -30259,8 +30259,8 @@ const EMITEN_DATA = [
   {
     "ticker": "MLPT",
     "category": "Tech/Infra",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 272.0,
+    "change": 1.49,
     "history": [
       {
         "date": "2026-10-01",
@@ -30736,10 +30736,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 268.0,
+        "high": 284.0,
+        "low": 266.0,
+        "close": 272.0,
         "volume": 805800
       }
     ]
@@ -30747,8 +30747,8 @@ const EMITEN_DATA = [
   {
     "ticker": "MTDL",
     "category": "Tech/Infra",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 402.0,
+    "change": 0.5,
     "history": [
       {
         "date": "2026-10-01",
@@ -31224,10 +31224,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 398.0,
+        "high": 402.0,
+        "low": 398.0,
+        "close": 402.0,
         "volume": 160600
       }
     ]
@@ -31235,8 +31235,8 @@ const EMITEN_DATA = [
   {
     "ticker": "MYOR",
     "category": "Consumer/Health",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1495.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -31712,10 +31712,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1480.0,
+        "high": 1500.0,
+        "low": 1480.0,
+        "close": 1495.0,
         "volume": 1288800
       }
     ]
@@ -31723,8 +31723,8 @@ const EMITEN_DATA = [
   {
     "ticker": "CMRY",
     "category": "Consumer/Health",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 4320.0,
+    "change": 2.86,
     "history": [
       {
         "date": "2026-10-01",
@@ -32200,10 +32200,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 4200.0,
+        "high": 4320.0,
+        "low": 4190.0,
+        "close": 4320.0,
         "volume": 1517700
       }
     ]
@@ -32211,8 +32211,8 @@ const EMITEN_DATA = [
   {
     "ticker": "ACES",
     "category": "Consumer/Health",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 376.0,
+    "change": -0.53,
     "history": [
       {
         "date": "2026-10-01",
@@ -32688,10 +32688,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 378.0,
+        "high": 380.0,
+        "low": 374.0,
+        "close": 376.0,
         "volume": 33710700
       }
     ]
@@ -32699,8 +32699,8 @@ const EMITEN_DATA = [
   {
     "ticker": "MAPI",
     "category": "Consumer/Health",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 895.0,
+    "change": -0.56,
     "history": [
       {
         "date": "2026-10-01",
@@ -33176,10 +33176,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 900.0,
+        "high": 910.0,
+        "low": 895.0,
+        "close": 895.0,
         "volume": 8394800
       }
     ]
@@ -33187,8 +33187,8 @@ const EMITEN_DATA = [
   {
     "ticker": "MAPA",
     "category": "Consumer/Health",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 565.0,
+    "change": -1.74,
     "history": [
       {
         "date": "2026-10-01",
@@ -33664,10 +33664,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 575.0,
+        "high": 585.0,
+        "low": 565.0,
+        "close": 565.0,
         "volume": 3193500
       }
     ]
@@ -33675,8 +33675,8 @@ const EMITEN_DATA = [
   {
     "ticker": "RALS",
     "category": "Consumer/Health",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 368.0,
+    "change": 0.55,
     "history": [
       {
         "date": "2026-10-01",
@@ -34152,10 +34152,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 364.0,
+        "high": 370.0,
+        "low": 364.0,
+        "close": 368.0,
         "volume": 874100
       }
     ]
@@ -34163,8 +34163,8 @@ const EMITEN_DATA = [
   {
     "ticker": "LPPF",
     "category": "Consumer/Health",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1640.0,
+    "change": 0.61,
     "history": [
       {
         "date": "2026-10-01",
@@ -34640,10 +34640,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1630.0,
+        "high": 1650.0,
+        "low": 1630.0,
+        "close": 1640.0,
         "volume": 1025800
       }
     ]
@@ -34651,8 +34651,8 @@ const EMITEN_DATA = [
   {
     "ticker": "ERAA",
     "category": "Consumer/Health",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 466.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -35128,10 +35128,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 466.0,
+        "high": 472.0,
+        "low": 464.0,
+        "close": 466.0,
         "volume": 11102100
       }
     ]
@@ -35139,8 +35139,8 @@ const EMITEN_DATA = [
   {
     "ticker": "MIKA",
     "category": "Consumer/Health",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1375.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -35616,10 +35616,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1375.0,
+        "high": 1395.0,
+        "low": 1355.0,
+        "close": 1375.0,
         "volume": 1414700
       }
     ]
@@ -35627,8 +35627,8 @@ const EMITEN_DATA = [
   {
     "ticker": "HEAL",
     "category": "Consumer/Health",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 456.0,
+    "change": -0.44,
     "history": [
       {
         "date": "2026-10-01",
@@ -36104,10 +36104,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 460.0,
+        "high": 464.0,
+        "low": 456.0,
+        "close": 456.0,
         "volume": 1379100
       }
     ]
@@ -36115,8 +36115,8 @@ const EMITEN_DATA = [
   {
     "ticker": "SILO",
     "category": "Consumer/Health",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1385.0,
+    "change": -0.36,
     "history": [
       {
         "date": "2026-10-01",
@@ -36592,10 +36592,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1390.0,
+        "high": 1420.0,
+        "low": 1370.0,
+        "close": 1385.0,
         "volume": 213800
       }
     ]
@@ -36603,8 +36603,8 @@ const EMITEN_DATA = [
   {
     "ticker": "SIDO",
     "category": "Consumer/Health",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 340.0,
+    "change": 2.41,
     "history": [
       {
         "date": "2026-10-01",
@@ -37080,10 +37080,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 332.0,
+        "high": 342.0,
+        "low": 332.0,
+        "close": 340.0,
         "volume": 21322000
       }
     ]
@@ -37091,8 +37091,8 @@ const EMITEN_DATA = [
   {
     "ticker": "TSPC",
     "category": "Consumer/Health",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 2260.0,
+    "change": 0.89,
     "history": [
       {
         "date": "2026-10-01",
@@ -37568,10 +37568,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 2260.0,
+        "high": 2270.0,
+        "low": 2240.0,
+        "close": 2260.0,
         "volume": 291200
       }
     ]
@@ -37579,8 +37579,8 @@ const EMITEN_DATA = [
   {
     "ticker": "KAEF",
     "category": "Consumer/Health",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 336.0,
+    "change": 1.2,
     "history": [
       {
         "date": "2026-10-01",
@@ -38056,10 +38056,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 332.0,
+        "high": 336.0,
+        "low": 330.0,
+        "close": 336.0,
         "volume": 118400
       }
     ]
@@ -38067,8 +38067,8 @@ const EMITEN_DATA = [
   {
     "ticker": "CLEO",
     "category": "Consumer/Health",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 322.0,
+    "change": 5.23,
     "history": [
       {
         "date": "2026-10-01",
@@ -38544,10 +38544,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 306.0,
+        "high": 360.0,
+        "low": 300.0,
+        "close": 322.0,
         "volume": 17537800
       }
     ]
@@ -38555,8 +38555,8 @@ const EMITEN_DATA = [
   {
     "ticker": "ULTJ",
     "category": "Consumer/Health",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1975.0,
+    "change": 0.25,
     "history": [
       {
         "date": "2026-10-01",
@@ -39032,10 +39032,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1970.0,
+        "high": 1980.0,
+        "low": 1965.0,
+        "close": 1975.0,
         "volume": 719200
       }
     ]
@@ -39043,8 +39043,8 @@ const EMITEN_DATA = [
   {
     "ticker": "BSDE",
     "category": "Property",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 378.0,
+    "change": 0.53,
     "history": [
       {
         "date": "2026-10-01",
@@ -39520,10 +39520,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 376.0,
+        "high": 382.0,
+        "low": 376.0,
+        "close": 378.0,
         "volume": 3834900
       }
     ]
@@ -39531,8 +39531,8 @@ const EMITEN_DATA = [
   {
     "ticker": "CTRA",
     "category": "Property",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 440.0,
+    "change": 0.46,
     "history": [
       {
         "date": "2026-10-01",
@@ -40008,10 +40008,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 440.0,
+        "high": 446.0,
+        "low": 440.0,
+        "close": 440.0,
         "volume": 7344900
       }
     ]
@@ -40019,8 +40019,8 @@ const EMITEN_DATA = [
   {
     "ticker": "PWON",
     "category": "Property",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 312.0,
+    "change": -0.64,
     "history": [
       {
         "date": "2026-10-01",
@@ -40496,10 +40496,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 316.0,
+        "high": 320.0,
+        "low": 310.0,
+        "close": 312.0,
         "volume": 49869300
       }
     ]
@@ -40507,8 +40507,8 @@ const EMITEN_DATA = [
   {
     "ticker": "SMRA",
     "category": "Property",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 254.0,
+    "change": 1.6,
     "history": [
       {
         "date": "2026-10-01",
@@ -40984,10 +40984,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 250.0,
+        "high": 254.0,
+        "low": 248.0,
+        "close": 254.0,
         "volume": 26379200
       }
     ]
@@ -40995,8 +40995,8 @@ const EMITEN_DATA = [
   {
     "ticker": "ASRI",
     "category": "Property",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 90.0,
+    "change": -1.1,
     "history": [
       {
         "date": "2026-10-01",
@@ -41472,10 +41472,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 91.0,
+        "high": 91.0,
+        "low": 90.0,
+        "close": 90.0,
         "volume": 2849100
       }
     ]
@@ -41952,6 +41952,14 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-22",
+        "open": 133.0,
+        "high": 133.0,
+        "low": 133.0,
+        "close": 133.0,
+        "volume": 0
+      },
+      {
+        "date": "2026-12-23",
         "open": 133.0,
         "high": 133.0,
         "low": 133.0,
@@ -42437,6 +42445,14 @@ const EMITEN_DATA = [
         "low": 161.0,
         "close": 161.0,
         "volume": 0
+      },
+      {
+        "date": "2026-12-23",
+        "open": 161.0,
+        "high": 161.0,
+        "low": 161.0,
+        "close": 161.0,
+        "volume": 0
       }
     ]
   },
@@ -42917,14 +42933,22 @@ const EMITEN_DATA = [
         "low": 204.0,
         "close": 204.0,
         "volume": 0
+      },
+      {
+        "date": "2026-12-23",
+        "open": 204.0,
+        "high": 204.0,
+        "low": 204.0,
+        "close": 204.0,
+        "volume": 0
       }
     ]
   },
   {
     "ticker": "TOTL",
     "category": "Property",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1090.0,
+    "change": 0.93,
     "history": [
       {
         "date": "2026-10-01",
@@ -43400,10 +43424,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1080.0,
+        "high": 1100.0,
+        "low": 1080.0,
+        "close": 1090.0,
         "volume": 304300
       }
     ]
@@ -43411,8 +43435,8 @@ const EMITEN_DATA = [
   {
     "ticker": "DILD",
     "category": "Property",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 103.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -43888,10 +43912,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 103.0,
+        "high": 106.0,
+        "low": 103.0,
+        "close": 103.0,
         "volume": 2681400
       }
     ]
@@ -43899,8 +43923,8 @@ const EMITEN_DATA = [
   {
     "ticker": "JGLE",
     "category": "Property",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 23.0,
+    "change": -4.17,
     "history": [
       {
         "date": "2026-10-01",
@@ -44376,10 +44400,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 24.0,
+        "high": 25.0,
+        "low": 23.0,
+        "close": 23.0,
         "volume": 37119500
       }
     ]
@@ -44387,8 +44411,8 @@ const EMITEN_DATA = [
   {
     "ticker": "SMGR",
     "category": "Industrial/Agro",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1395.0,
+    "change": 0.36,
     "history": [
       {
         "date": "2026-10-01",
@@ -44864,10 +44888,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1400.0,
+        "high": 1410.0,
+        "low": 1385.0,
+        "close": 1395.0,
         "volume": 4846200
       }
     ]
@@ -44875,8 +44899,8 @@ const EMITEN_DATA = [
   {
     "ticker": "INTP",
     "category": "Industrial/Agro",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 5900.0,
+    "change": -1.26,
     "history": [
       {
         "date": "2026-10-01",
@@ -45352,10 +45376,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 6000.0,
+        "high": 6125.0,
+        "low": 5900.0,
+        "close": 5900.0,
         "volume": 779700
       }
     ]
@@ -45363,8 +45387,8 @@ const EMITEN_DATA = [
   {
     "ticker": "UNTR",
     "category": "Industrial/Agro",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 24975.0,
+    "change": -0.2,
     "history": [
       {
         "date": "2026-10-01",
@@ -45840,10 +45864,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 25025.0,
+        "high": 25025.0,
+        "low": 24725.0,
+        "close": 24975.0,
         "volume": 1125300
       }
     ]
@@ -45851,8 +45875,8 @@ const EMITEN_DATA = [
   {
     "ticker": "AUTO",
     "category": "Industrial/Agro",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 2790.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -46328,10 +46352,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 2800.0,
+        "high": 2820.0,
+        "low": 2790.0,
+        "close": 2790.0,
         "volume": 335700
       }
     ]
@@ -46339,8 +46363,8 @@ const EMITEN_DATA = [
   {
     "ticker": "GJTL",
     "category": "Industrial/Agro",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1090.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -46816,10 +46840,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1095.0,
+        "high": 1100.0,
+        "low": 1085.0,
+        "close": 1090.0,
         "volume": 884300
       }
     ]
@@ -46827,8 +46851,8 @@ const EMITEN_DATA = [
   {
     "ticker": "SMSM",
     "category": "Industrial/Agro",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1695.0,
+    "change": 0.89,
     "history": [
       {
         "date": "2026-10-01",
@@ -47304,10 +47328,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1680.0,
+        "high": 1705.0,
+        "low": 1675.0,
+        "close": 1695.0,
         "volume": 2160400
       }
     ]
@@ -47315,8 +47339,8 @@ const EMITEN_DATA = [
   {
     "ticker": "MAIN",
     "category": "Industrial/Agro",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 505.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -47792,10 +47816,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 505.0,
+        "high": 510.0,
+        "low": 500.0,
+        "close": 505.0,
         "volume": 257100
       }
     ]
@@ -47803,8 +47827,8 @@ const EMITEN_DATA = [
   {
     "ticker": "JPFA",
     "category": "Industrial/Agro",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1280.0,
+    "change": -0.78,
     "history": [
       {
         "date": "2026-10-01",
@@ -48280,10 +48304,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1290.0,
+        "high": 1305.0,
+        "low": 1270.0,
+        "close": 1280.0,
         "volume": 13513200
       }
     ]
@@ -48291,8 +48315,8 @@ const EMITEN_DATA = [
   {
     "ticker": "TAPG",
     "category": "Industrial/Agro",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1685.0,
+    "change": -1.46,
     "history": [
       {
         "date": "2026-10-01",
@@ -48768,10 +48792,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1710.0,
+        "high": 1715.0,
+        "low": 1680.0,
+        "close": 1685.0,
         "volume": 5962700
       }
     ]
@@ -48779,8 +48803,8 @@ const EMITEN_DATA = [
   {
     "ticker": "DSNG",
     "category": "Industrial/Agro",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1255.0,
+    "change": -2.33,
     "history": [
       {
         "date": "2026-10-01",
@@ -49256,10 +49280,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1285.0,
+        "high": 1300.0,
+        "low": 1255.0,
+        "close": 1255.0,
         "volume": 1705300
       }
     ]
@@ -49267,8 +49291,8 @@ const EMITEN_DATA = [
   {
     "ticker": "SSMS",
     "category": "Industrial/Agro",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 960.0,
+    "change": 0.52,
     "history": [
       {
         "date": "2026-10-01",
@@ -49744,10 +49768,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 955.0,
+        "high": 965.0,
+        "low": 945.0,
+        "close": 960.0,
         "volume": 2536200
       }
     ]
@@ -49755,8 +49779,8 @@ const EMITEN_DATA = [
   {
     "ticker": "LSIP",
     "category": "Industrial/Agro",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 1395.0,
+    "change": 0.72,
     "history": [
       {
         "date": "2026-10-01",
@@ -50232,10 +50256,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 1385.0,
+        "high": 1410.0,
+        "low": 1385.0,
+        "close": 1395.0,
         "volume": 6662200
       }
     ]
@@ -50243,8 +50267,8 @@ const EMITEN_DATA = [
   {
     "ticker": "AALI",
     "category": "Industrial/Agro",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 9350.0,
+    "change": 0.0,
     "history": [
       {
         "date": "2026-10-01",
@@ -50720,10 +50744,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 9350.0,
+        "high": 9450.0,
+        "low": 9300.0,
+        "close": 9350.0,
         "volume": 407300
       }
     ]
@@ -50731,8 +50755,8 @@ const EMITEN_DATA = [
   {
     "ticker": "ASSA",
     "category": "Industrial/Agro",
-    "price": 0.0,
-    "change": -100.0,
+    "price": 460.0,
+    "change": -0.86,
     "history": [
       {
         "date": "2026-10-01",
@@ -51208,10 +51232,10 @@ const EMITEN_DATA = [
       },
       {
         "date": "2026-12-23",
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
+        "open": 464.0,
+        "high": 466.0,
+        "low": 460.0,
+        "close": 460.0,
         "volume": 1956900
       }
     ]
